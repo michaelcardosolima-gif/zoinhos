@@ -35,12 +35,12 @@ li{margin:.3em 0}
 .menu summary::-webkit-details-marker{display:none}
 .menu nav{position:absolute;left:0;right:0;top:62px;background:var(--branco);border-bottom:1px solid var(--borda);box-shadow:var(--sombra)}
 .menu nav a{display:block;padding:14px 22px;text-decoration:none;font-weight:700;border-top:1px solid var(--borda)}
+.nav-pc{display:none}
 @media (min-width:860px){
-  .menu summary{display:none}
-  .menu nav{position:static;display:flex;gap:6px;border:0;box-shadow:none;background:none}
-  .menu nav a{border:0;padding:10px 12px;border-radius:10px}
-  .menu nav a:hover{background:var(--azul-claro)}
-  .menu:not([open]) nav{display:flex}
+  .menu{display:none}
+  .nav-pc{display:flex;gap:4px}
+  .nav-pc a{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:700}
+  .nav-pc a:hover{background:var(--azul-claro)}
 }
 
 /* Botões e formulários */

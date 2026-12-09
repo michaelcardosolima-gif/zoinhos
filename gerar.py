@@ -125,6 +125,8 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
     adsense = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={C.ADSENSE_ID}" crossorigin="anonymous"></script>'
                if C.ADSENSE_ID else "")
     cats_pub = [c for c in C.CATEGORIAS if c["publicada"]]
+    LINKS = ('<a href="/artigos/">Artigos</a>' + "".join(f'<a href="/categoria/{c["slug"]}/">{"Bebês" if c["slug"] == "bebes" else esc(c["nome"])}</a>' for c in cats_pub)
+             + '<a href="/materiais/">Materiais grátis</a><a href="/sobre/">Sobre</a>')
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -157,8 +159,9 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <a class="pular" href="#principal">Pular para o conteúdo</a>
 <header class="topo"><div class="container">
 <a class="marca" href="/" aria-label="Zoinhos — página inicial">{LOGO}<span>Zoinhos</span></a>
+<nav class="nav-pc" aria-label="Principal">{LINKS}</nav>
 <details class="menu"><summary aria-label="Abrir menu">Menu</summary>
-<nav aria-label="Principal"><a href="/artigos/">Artigos</a>{"".join(f'<a href="/categoria/{c["slug"]}/">{"Bebês" if c["slug"]=="bebes" else esc(c["nome"])}</a>' for c in cats_pub)}<a href="/materiais/">Materiais grátis</a><a href="/sobre/">Sobre</a></nav>
+<nav aria-label="Principal no celular">{LINKS}</nav>
 </details>
 </div></header>
 <main id="principal">
