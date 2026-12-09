@@ -80,7 +80,7 @@ Se o bebê nasceu antes do tempo, compare o desenvolvimento dele com a **idade c
 
 A diretriz brasileira para crianças saudáveis lista alguns marcos que, quando não aparecem, merecem uma avaliação completa com o oftalmologista:
 
-- **Aos 2 meses:** não faz contato visual.
+- **Aos 2 meses:** não faz contato visual. Veja [Bebê não faz contato visual: quando é normal e quando avaliar](/contato-visual-bebe/).
 - **Aos 3 meses:** não dá o sorriso social nem acompanha objetos com os olhos.
 - **Aos 6 meses:** não estende a mão para pegar brinquedos.
 - **Por volta de 11 meses:** não reconhece rostos conhecidos.
