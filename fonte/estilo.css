@@ -112,7 +112,8 @@ li{margin:.3em 0}
 .conteudo th,.conteudo td{border:1px solid var(--borda);padding:10px 12px;text-align:left;vertical-align:top}
 .conteudo th{background:var(--azul-claro)}
 .tabela-rolar{overflow-x:auto;margin:0 -18px 1.2em;padding:0 18px}
-.tabela-rolar table{min-width:520px;margin:0}
+.tabela-rolar table{margin:0}
+.tabela-rolar table:has(th:nth-child(3)){min-width:520px}
 .caixa-alerta{background:var(--alerta-claro);border:1px solid #f3c7bb;border-radius:var(--raio);padding:4px 20px 8px;margin:1.6em 0}
 .caixa-alerta h2{color:var(--alerta);margin-top:.8em}
 .faq h3{margin-top:1.2em}
