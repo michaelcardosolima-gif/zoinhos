@@ -17,6 +17,8 @@ import config as C
 SAIDA = os.path.join(RAIZ, "docs")
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 ERROS = []
+import hashlib
+VERSAO_CSS = hashlib.md5(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonte", "estilo.css"), "rb").read()).hexdigest()[:8]
 
 
 # ---------- utilidades ----------
@@ -152,7 +154,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/estilo.css">
+<link rel="stylesheet" href="/estilo.css?v={VERSAO_CSS}">
 {adsense}{ld}
 </head>
 <body>
