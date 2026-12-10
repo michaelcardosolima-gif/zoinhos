@@ -130,8 +130,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
     adsense = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={C.ADSENSE_ID}" crossorigin="anonymous"></script>'
                if C.ADSENSE_ID else "")
     cats_pub = [c for c in C.CATEGORIAS if c["publicada"]]
-    LINKS = ('<a href="/artigos/">Artigos</a>' + "".join(f'<a href="/categoria/{c["slug"]}/">{"Bebês" if c["slug"] == "bebes" else esc(c["nome"])}</a>' for c in cats_pub)
-             + '<a href="/materiais/">Materiais grátis</a><a href="/sobre/">Sobre</a>')
+    LINKS = '<a href="/artigos/">Artigos</a><a href="/temas/">Temas</a><a href="/materiais/">Materiais grátis</a><a href="/sobre/">Sobre</a>'
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -259,7 +258,7 @@ def pagina_artigo(a, todos):
 <h1>{esc(a['titulo'])}</h1>
 <p class="resumo">{esc(a['resumo'])}</p>
 <p class="meta"><span>Por {esc(C.AUTOR)}</span><span>Publicado em {data_br(a['publicado'])}</span>{atualizado}<span>{a['leitura']} min de leitura</span>{revisao}</p>
-<figure class="capa">{picture(a['capa'], a['capa_alt'], prioridade=True)}<figcaption>Foto: {esc(a['capa_credito'])} / Pexels</figcaption></figure>
+<figure class="capa">{picture(a['capa'], a['capa_alt'], prioridade=True)}<figcaption>Foto: {esc(a['capa_credito'])}{'' if a['capa_credito']=='Pexels' else ' / Pexels'}</figcaption></figure>
 <div class="resposta"><strong class="rot">Resposta rápida</strong><p>{esc(a['resposta'])}</p></div>
 {indice}
 <div class="conteudo">{corpo}</div>
@@ -366,6 +365,17 @@ def pagina_lista(arts):
                                   conteudo))
 
 
+def pagina_temas(arts):
+    cats = ""
+    for c in C.CATEGORIAS:
+        if not c["publicada"]:
+            continue
+        n = sum(1 for a in arts if a["categoria"] == c["slug"])
+        cats += f'<a class="cat" href="/categoria/{c["slug"]}/"><strong>{esc(c["nome"])}</strong><span>{n} artigos · {esc(c["intro"])}</span></a>'
+    conteudo = f'<div class="container"><p class="trilha"><a href="/">Início</a> › Temas</p><h1>Temas</h1><div class="categorias">{cats}</div></div>'
+    escrever("/temas/", moldura("/temas/", "Temas", "Todos os temas do Zoinhos sobre visão infantil: bebês, sinais de alerta, óculos, estrabismo, escola, olho vermelho, exames, doenças e apoio.", conteudo))
+
+
 def pagina_materiais():
     cards = ""
     for m in C.MATERIAIS.values():
@@ -404,7 +414,7 @@ def pagina_404():
 
 
 def arquivos_tecnicos(arts):
-    paginas = ["/", "/artigos/", "/materiais/"] + [f'/categoria/{c["slug"]}/' for c in C.CATEGORIAS if c["publicada"]]
+    paginas = ["/", "/artigos/", "/materiais/", "/temas/"] + [f'/categoria/{c["slug"]}/' for c in C.CATEGORIAS if c["publicada"]]
     hoje = datetime.date.today().isoformat()
     linhas = [f"<url><loc>{url(p)}</loc><lastmod>{hoje}</lastmod></url>" for p in paginas]
     linhas += [f'<url><loc>{url("/" + a["slug"] + "/")}</loc><lastmod>{a["atualizado"]}</lastmod></url>' for a in arts]
@@ -430,7 +440,7 @@ def main():
     arts = [ler_artigo(os.path.join(pasta, f)) for f in sorted(os.listdir(pasta)) if f.endswith(".md")]
     arts.sort(key=lambda a: (a["tipo"] != "Guia", a["publicado"]), reverse=False)
     # links internos para páginas que não existem
-    existentes = {"/" + a["slug"] + "/" for a in arts} | {"/materiais/", "/artigos/", "/"}
+    existentes = {"/" + a["slug"] + "/" for a in arts} | {"/materiais/", "/artigos/", "/", "/temas/"}
     for a in arts:
         for link in re.findall(r"\]\((/[^)]*)\)", a["corpo_md"]):
             if link not in existentes:
@@ -444,6 +454,7 @@ def main():
         if c["publicada"]:
             pagina_categoria(c, arts)
     pagina_lista(arts)
+    pagina_temas(arts)
     pagina_materiais()
     paginas_institucionais()
     pagina_404()
