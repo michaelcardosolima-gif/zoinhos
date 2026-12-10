@@ -148,8 +148,9 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1d4e89">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1F3A5F">
+<link rel="icon" href="/marca/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/marca/icone-180.png">
 <link rel="preconnect" href="https://images.pexels.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -160,7 +161,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <body>
 <a class="pular" href="#principal">Pular para o conteúdo</a>
 <header class="topo"><div class="container">
-<a class="marca" href="/" aria-label="Zoinhos — página inicial">{LOGO}<span>Zoinhos</span></a>
+<a class="marca" href="/"><img src="/marca/logo-topo.svg" alt="Zoinhos — página inicial" width="153" height="28"></a>
 <nav class="nav-pc" aria-label="Principal">{LINKS}</nav>
 <details class="menu"><summary aria-label="Abrir menu">Menu</summary>
 <nav aria-label="Principal no celular">{LINKS}</nav>
@@ -171,7 +172,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 </main>
 <footer class="rodape"><div class="container">
 <div class="colunas">
-<div><p class="marca" style="color:#fff">{LOGO}<span>Zoinhos</span></p><p>{esc(C.SLOGAN)}.</p></div>
+<div><p class="selo"><img src="/marca/logo-completo.svg" alt="Zoinhos — visão infantil" width="200" height="84" loading="lazy"></p><p>{esc(C.SLOGAN)}.</p></div>
 <div><strong>Navegar</strong><ul><li><a href="/artigos/">Todos os artigos</a></li><li><a href="/materiais/">Materiais grátis</a></li><li><a href="/sobre/">Sobre o Zoinhos</a></li><li><a href="/contato/">Contato</a></li></ul></div>
 <div><strong>Transparência</strong><ul><li><a href="/politica-editorial/">Política editorial</a></li><li><a href="/privacidade/">Privacidade</a></li><li><a href="/cookies/">Cookies</a></li><li><a href="/termos/">Termos de uso</a></li></ul></div>
 </div>
@@ -235,7 +236,7 @@ def pagina_artigo(a, todos):
         "description": a["descricao"], "image": [img_pexels(a["capa"], 1600, 900)],
         "datePublished": a["publicado"], "dateModified": a["atualizado"],
         "author": {"@type": "Organization", "name": C.AUTOR, "url": url("/sobre/")},
-        "publisher": {"@type": "Organization", "name": C.SITE_NOME, "url": url("/")},
+        "publisher": {"@type": "Organization", "name": C.SITE_NOME, "url": url("/"), "logo": {"@type": "ImageObject", "url": url("/marca/logo-completo.png")}},
         "mainEntityOfPage": url(cam), "inLanguage": "pt-BR",
     }, {
         "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -296,7 +297,7 @@ def pagina_inicio(arts):
 <li>Recém-nascido com olho vermelho ou secreção</li></ul></div></div></section>
 <section class="secao"><div class="container"><h2>Materiais grátis</h2><div class="grade duas">{mats}</div></div></section>"""
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": C.SITE_NOME, "url": url("/"), "inLanguage": "pt-BR"},
-          {"@context": "https://schema.org", "@type": "Organization", "name": C.SITE_NOME, "url": url("/"), "email": C.EMAIL}]
+          {"@context": "https://schema.org", "@type": "Organization", "name": C.SITE_NOME, "url": url("/"), "email": C.EMAIL, "logo": url("/marca/logo-completo.png")}]
     escrever("/", moldura("/", C.SITE_NOME,
                           "Zoinhos: guias sobre visão infantil para famílias e professores. Teste do olhinho, olho torto, óculos, consultas e sinais de alerta.",
                           conteudo, jsonld=ld))
@@ -439,7 +440,7 @@ def main():
     paginas_institucionais()
     pagina_404()
     shutil.copy(os.path.join(RAIZ, "fonte", "estilo.css"), SAIDA)
-    open(os.path.join(SAIDA, "favicon.svg"), "w").write(LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"'))
+    shutil.copytree(os.path.join(RAIZ, "fonte", "marca"), os.path.join(SAIDA, "marca"))
     os.makedirs(os.path.join(SAIDA, "materiais"), exist_ok=True)
     for m in C.MATERIAIS.values():
         origem = os.path.join(RAIZ, "fonte", "pdf", m["arquivo"])

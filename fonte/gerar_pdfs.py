@@ -9,7 +9,7 @@ from reportlab.pdfgen import canvas
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PASTA = os.path.join(AQUI, "pdf")
 os.makedirs(PASTA, exist_ok=True)
-AZUL, SOL, CINZA, TEXTO, BORDA = HexColor("#1d4e89"), HexColor("#f4a63a"), HexColor("#566273"), HexColor("#1f2a37"), HexColor("#d9d0c2")
+AZUL, SOL, CINZA, TEXTO, BORDA = HexColor("#1F3A5F"), HexColor("#E8553F"), HexColor("#566273"), HexColor("#1f2a37"), HexColor("#d9d0c2")
 L, A = A4
 M = 18 * mm
 

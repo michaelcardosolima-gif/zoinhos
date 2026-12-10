@@ -10,6 +10,7 @@ Site estático gerado com Python. O GitHub Pages publica a pasta `docs/`.
 | `conteudo/paginas/` | Sobre, Política editorial, Contato, Privacidade, Cookies e Termos |
 | `config.py` | Nome, endereço, e-mail, revisor, AdSense, categorias e materiais |
 | `fonte/estilo.css` | O visual do site |
+| `fonte/marca/` | Logo completo (SVG e PNG), logo do topo, ícone da aba e ícone do celular |
 | `fonte/gerar_pdfs.py` | Gera os PDFs grátis em `fonte/pdf/` |
 | `gerar.py` | Monta o site inteiro em `docs/` |
 | `MODELO-ARTIGO.md` | Modelo para escrever um artigo novo |

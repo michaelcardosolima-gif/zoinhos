@@ -1,7 +1,7 @@
 /* Zoinhos — estilo mobile first */
 :root{
-  --azul:#1d4e89; --azul-esc:#143a68; --azul-claro:#eaf2fb;
-  --sol:#f4a63a; --sol-claro:#fff3df;
+  --azul:#1F3A5F; --azul-esc:#152a46; --azul-claro:#e8f3fb; --link:#1c6699; --ceu:#2E9BDA;
+  --sol:#E8553F; --sol-claro:#fdece8;
   --creme:#fffaf3; --branco:#fff; --texto:#1f2a37; --cinza:#566273; --borda:#e7dfd2;
   --alerta:#b4321c; --alerta-claro:#fff0ec;
   --raio:16px; --sombra:0 2px 10px rgba(20,40,70,.08);
@@ -12,10 +12,10 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--creme);color:var(--texto);
   font:400 18px/1.65 "Nunito",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 img{max-width:100%;height:auto;display:block}
-a{color:var(--azul);text-underline-offset:3px}
+a{color:var(--link);text-underline-offset:3px}
 a:hover{color:var(--azul-esc)}
-:focus-visible{outline:3px solid var(--sol);outline-offset:2px;border-radius:4px}
-h1,h2,h3{line-height:1.25;font-weight:800;color:#13253d}
+:focus-visible{outline:3px solid var(--ceu);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.25;font-weight:800;color:var(--azul)}
 h1{font-size:1.85rem;margin:.4em 0 .3em}
 h2{font-size:1.45rem;margin:1.8em 0 .5em}
 h3{font-size:1.15rem;margin:1.4em 0 .4em}
@@ -29,7 +29,8 @@ li{margin:.3em 0}
 .topo{background:var(--branco);border-bottom:1px solid var(--borda);position:sticky;top:0;z-index:20}
 .topo .container{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:12px}
 .marca{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--azul);font-weight:900;font-size:1.45rem;letter-spacing:-.01em}
-.marca svg{width:44px;height:26px}
+.marca img{height:28px;width:auto}
+@media (min-width:860px){.marca img{height:32px}}
 .menu summary{list-style:none;cursor:pointer;min-height:44px;min-width:44px;display:flex;align-items:center;justify-content:center;
   border:1px solid var(--borda);border-radius:12px;padding:0 14px;font-weight:700;color:var(--azul)}
 .menu summary::-webkit-details-marker{display:none}
@@ -47,7 +48,7 @@ li{margin:.3em 0}
 .botao{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;
   background:var(--azul);color:#fff;font-weight:800;text-decoration:none;border:0;font-size:1rem;cursor:pointer}
 .botao:hover{background:var(--azul-esc);color:#fff}
-.botao.sec{background:var(--sol-claro);color:#6b3e00}
+.botao.sec{background:var(--sol-claro);color:#9a2f1d}
 .busca{display:flex;gap:8px;margin:18px 0 6px}
 .busca input{flex:1;min-height:52px;border:2px solid var(--borda);border-radius:999px;padding:0 20px;font:inherit;background:#fff;min-width:0}
 .busca input:focus{border-color:var(--azul);outline:none}
@@ -69,12 +70,12 @@ li{margin:.3em 0}
 .cartao img{aspect-ratio:16/9;object-fit:cover;width:100%}
 .cartao .corpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cartao h3{margin:0;font-size:1.12rem}
-.cartao h3 a{text-decoration:none;color:#13253d}
+.cartao h3 a{text-decoration:none;color:var(--azul)}
 .cartao h3 a::after{content:"";position:absolute;inset:0}
 .cartao{position:relative}
 .cartao p{margin:0;color:var(--cinza);font-size:.98rem}
 .etiqueta{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--azul);background:var(--azul-claro);border-radius:999px;padding:3px 10px;align-self:flex-start}
-.etiqueta.guia{background:var(--sol-claro);color:#7a4500}
+.etiqueta.guia{background:var(--sol-claro);color:#9a2f1d}
 .destaque{display:grid;gap:0;grid-template-columns:minmax(0,1fr)}
 @media (min-width:860px){.destaque{grid-template-columns:1.2fr 1fr}.destaque img{height:100%;aspect-ratio:auto}}
 .destaque h3{font-size:1.4rem}
@@ -86,7 +87,7 @@ li{margin:.3em 0}
 .cat span{font-size:.95rem;color:var(--cinza)}
 .cat.breve{opacity:.75;background:transparent;border-style:dashed}
 .cat.breve strong{color:var(--cinza)}
-.cat em{font-style:normal;font-size:.75rem;font-weight:800;text-transform:uppercase;color:#7a4500;background:var(--sol-claro);border-radius:999px;padding:2px 8px;margin-left:6px}
+.cat em{font-style:normal;font-size:.75rem;font-weight:800;text-transform:uppercase;color:#9a2f1d;background:var(--sol-claro);border-radius:999px;padding:2px 8px;margin-left:6px}
 .faixa-alerta{background:var(--alerta-claro);border:1px solid #f3c7bb;border-radius:var(--raio);padding:18px 20px}
 .faixa-alerta h2{color:var(--alerta);margin-top:0;font-size:1.25rem}
 .faixa-alerta ul{margin:0;padding-left:1.2em}
@@ -101,7 +102,7 @@ li{margin:.3em 0}
 .capa img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .capa figcaption{font-size:.8rem;color:var(--cinza);padding:6px 18px 0}
 @media (min-width:760px){.capa{margin:0 0 6px}.capa img{border-radius:var(--raio)}.capa figcaption{padding-left:0}}
-.resposta{background:var(--azul-claro);border-left:6px solid var(--azul);border-radius:12px;padding:16px 18px;margin:22px 0}
+.resposta{background:var(--azul-claro);border-left:6px solid var(--ceu);border-radius:12px;padding:16px 18px;margin:22px 0}
 .resposta strong.rot{display:block;color:var(--azul);font-size:.85rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
 .resposta p{margin:0;font-size:1.06rem}
 .indice{background:#fff;border:1px solid var(--borda);border-radius:12px;padding:6px 18px;margin:0 0 10px}
@@ -132,14 +133,16 @@ li{margin:.3em 0}
 .vazio{color:var(--cinza)}
 
 /* Rodapé */
-.rodape{background:#13253d;color:#d9e2ee;padding:30px 0 40px;font-size:.95rem;margin-top:20px}
+.rodape{background:var(--azul);color:#d9e2ee;padding:30px 0 40px;font-size:.95rem;margin-top:20px}
 .rodape a{color:#fff}
 .rodape .colunas{display:grid;gap:18px}
 @media (min-width:760px){.rodape .colunas{grid-template-columns:1.4fr 1fr 1fr}}
 .rodape ul{list-style:none;padding:0;margin:0}
 .rodape li{margin:0}
 .rodape li a{display:inline-block;padding:6px 0}
-.rodape .aviso-medico{border-top:1px solid #2c4366;margin-top:20px;padding-top:14px;font-size:.88rem}
+.rodape .selo{display:inline-block;background:var(--creme);border-radius:14px;padding:10px 14px;margin:0 0 10px}
+.rodape .selo img{width:180px;height:auto}
+.rodape .aviso-medico{border-top:1px solid #34537c;margin-top:20px;padding-top:14px;font-size:.88rem}
 .pagina{max-width:var(--texto-largura);margin:0 auto;padding:10px 18px 30px}
 
 .busca .botao{flex:none}
