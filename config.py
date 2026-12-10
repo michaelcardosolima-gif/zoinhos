@@ -3,7 +3,7 @@
 
 SITE_NOME = "Zoinhos"
 SITE_URL = "https://www.zoinhos.com.br"   # endereço final (usado em canonical, Open Graph e sitemap)
-BASE_PATH = "/zoinhos"                      # "/zoinhos" enquanto estiver em michaelcardosolima-gif.github.io/zoinhos
+BASE_PATH = ""                              # vazio = site no domínio próprio (www.zoinhos.com.br)
 SLOGAN = "Visão infantil explicada para famílias e professores"
 
 # Enquanto a revisão clínica não terminar, deixe False: as páginas saem com "noindex"
