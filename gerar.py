@@ -113,6 +113,9 @@ def md_para_html(texto):
 
 
 # ---------- moldura das páginas ----------
+TEMA_HEAD = '<script>(function(){var t;try{t=localStorage.getItem("tema")}catch(e){}if(!t){t=matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro"}document.documentElement.dataset.tema=t})();</script>'
+TEMA_BOTAO = '<script>(function(){var b=document.getElementById("tema");function at(){var e=document.documentElement.dataset.tema==="escuro";b.setAttribute("aria-label",e?"Ativar modo claro":"Ativar modo noturno");b.title=e?"Modo claro":"Modo noturno";}at();b.addEventListener("click",function(){var n=document.documentElement.dataset.tema==="escuro"?"claro":"escuro";document.documentElement.dataset.tema=n;try{localStorage.setItem("tema",n)}catch(e){}at();});})();</script>'
+
 LOGO = ('<svg viewBox="0 0 44 26" aria-hidden="true"><ellipse cx="11" cy="13" rx="10" ry="11" fill="#fff" stroke="#1d4e89" stroke-width="2.5"/>'
         '<ellipse cx="33" cy="13" rx="10" ry="11" fill="#fff" stroke="#1d4e89" stroke-width="2.5"/>'
         '<circle cx="13" cy="14" r="5" fill="#1d4e89"/><circle cx="35" cy="14" r="5" fill="#1d4e89"/>'
@@ -148,7 +151,9 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="900">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1F3A5F">
+<meta name="theme-color" content="#1F3A5F" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1724" media="(prefers-color-scheme: dark)">
+{TEMA_HEAD}
 <link rel="icon" href="/marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/marca/icone-180.png">
 <link rel="preconnect" href="https://images.pexels.com">
@@ -161,11 +166,13 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <body>
 <a class="pular" href="#principal">Pular para o conteúdo</a>
 <header class="topo"><div class="container">
-<a class="marca" href="/"><img src="/marca/logo-topo.svg" alt="Zoinhos — página inicial" width="153" height="28"></a>
+<a class="marca" href="/" aria-label="Zoinhos — página inicial"><img class="logo-dia" src="/marca/logo-topo.svg" alt="Zoinhos" width="153" height="28"><img class="logo-noite" src="/marca/logo-topo-noite.svg" alt="Zoinhos" width="153" height="28"></a>
+<div class="topo-acoes"><button class="tema" type="button" id="tema" aria-label="Ativar modo noturno" title="Modo noturno"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 <nav class="nav-pc" aria-label="Principal">{LINKS}</nav>
 <details class="menu"><summary aria-label="Abrir menu">Menu</summary>
 <nav aria-label="Principal no celular">{LINKS}</nav>
 </details>
+</div>
 </div></header>
 <main id="principal">
 {conteudo}
@@ -179,6 +186,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <p class="aviso-medico">O Zoinhos tem conteúdo educativo e não substitui a consulta com o oftalmologista ou o pediatra. Em caso de reflexo branco na pupila, perda súbita da visão, pancada ou produto químico no olho, procure atendimento sem esperar.</p>
 <p>© {datetime.date.today().year} Zoinhos</p>
 </div></footer>
+{TEMA_BOTAO}
 </body>
 </html>"""
 

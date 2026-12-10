@@ -35,7 +35,7 @@ CATEGORIAS = [
     {"slug": "estrabismo", "nome": "Estrabismo e ambliopia",
      "intro": "Olho torto, olho preguiçoso e tampão.", "publicada": False},
     {"slug": "escola", "nome": "Escola e inclusão",
-     "intro": "Como família e escola podem ajudar a criança a enxergar melhor na sala.", "publicada": False},
+     "intro": "Como família e escola podem ajudar a criança a enxergar melhor na sala.", "publicada": True},
     {"slug": "olho-vermelho", "nome": "Olho vermelho, telas e sol",
      "intro": "Conjuntivite, alergia, uso de telas e proteção nas férias.", "publicada": False},
 ]
