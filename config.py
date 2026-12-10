@@ -19,7 +19,7 @@ REVISOR_NOME = ""                           # ex.: "Dra. Fulana de Tal"
 REVISOR_CRM = ""                            # ex.: "CRM-PR 00000"
 REVISOR_DATA = ""                           # ex.: "2027-01-15"
 
-ADSENSE_ID = ""                             # ex.: "ca-pub-0000000000000000" (gera o ads.txt e o código)
+ADSENSE_ID = "ca-pub-1118318143393775"                             # ex.: "ca-pub-0000000000000000" (gera o ads.txt e o código)
 
 CAPA_INICIO = {"id": "4388929", "alt": "Uma mãe sorridente conversa com o filho pequeno no colo, dentro de casa.",
                "credito": "Helena Lopes"}
