@@ -153,6 +153,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <meta name="theme-color" content="#1F3A5F" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1724" media="(prefers-color-scheme: dark)">
 {TEMA_HEAD}
+<link rel="alternate" type="application/rss+xml" title="Zoinhos" href="/feed.xml">
 <link rel="icon" href="/marca/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/marca/icone-180.png">
 <link rel="preconnect" href="https://images.pexels.com">
@@ -219,6 +220,19 @@ def bloco_material(chave):
 
 
 # ---------- páginas ----------
+def barra_compartilhar(a):
+    from urllib.parse import quote
+    u = url(f'/{a["slug"]}/')
+    t = a["titulo"]
+    wa = quote(f"{t} {u}")
+    return (f'<div class="partilha" data-url="{esc(u)}" data-titulo="{esc(t)}">'
+            f'<a class="p-wa" href="https://wa.me/?text={wa}" target="_blank" rel="noopener">WhatsApp</a>'
+            f'<a class="p-fb" href="https://www.facebook.com/sharer/sharer.php?u={quote(u)}" target="_blank" rel="noopener">Facebook</a>'
+            f'<a class="p-pin" href="https://br.pinterest.com/pin/create/button/?url={quote(u)}&media={quote(img_pexels(a["capa"], 1000, 1500))}&description={quote(t)}" target="_blank" rel="noopener">Pinterest</a>'
+            f'<button type="button" class="p-link" onclick="var d=this.parentNode;if(navigator.share){{navigator.share({{title:d.dataset.titulo,url:d.dataset.url}}).catch(function(){{}})}}else{{navigator.clipboard.writeText(d.dataset.url);this.textContent=\'Link copiado\'}}">Copiar link</button>'
+            '</div>')
+
+
 def pagina_artigo(a, todos):
     corpo, titulos = md_para_html(a["corpo_md"])
     cat = next(c for c in C.CATEGORIAS if c["slug"] == a["categoria"])
@@ -232,7 +246,12 @@ def pagina_artigo(a, todos):
         indice = f'<details class="indice" open><summary>Neste artigo</summary><ol>{itens}</ol></details>'
     refs = "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t, u in a["ref"])
     material = bloco_material(a["material"]) if a.get("material") else ""
-    relacionados = [x for x in todos if x["slug"] != a["slug"] and x["categoria"] == a["categoria"]][:3]
+    ligados = re.findall(r"\]\(/([a-z0-9-]+)/\)", a["corpo_md"])
+    por_slug = {x["slug"]: x for x in todos}
+    candidatos = [por_slug[s_] for s_ in dict.fromkeys(ligados) if s_ in por_slug and s_ != a["slug"]]
+    candidatos += [x for x in todos if x["slug"] != a["slug"] and x["categoria"] == a["categoria"]]
+    candidatos += [x for x in todos if x["slug"] != a["slug"] and f'](/{a["slug"]}/)' in x["corpo_md"]]
+    relacionados = list({x["slug"]: x for x in candidatos}.values())[:6]
     leia = ""
     if relacionados:
         leia = ('<section class="leia"><div class="container"><h2>Leia também</h2><div class="grade tres">'
@@ -260,9 +279,11 @@ def pagina_artigo(a, todos):
 <p class="meta"><span>Por {esc(C.AUTOR)}</span><span>Publicado em {data_br(a['publicado'])}</span>{atualizado}<span>{a['leitura']} min de leitura</span>{revisao}</p>
 <figure class="capa">{picture(a['capa'], a['capa_alt'], prioridade=True)}<figcaption>Foto: {esc(a['capa_credito'])}{'' if a['capa_credito']=='Pexels' else ' / Pexels'}</figcaption></figure>
 <div class="resposta"><strong class="rot">Resposta rápida</strong><p>{esc(a['resposta'])}</p></div>
+{barra_compartilhar(a)}
 {indice}
 <div class="conteudo">{corpo}</div>
 {material}
+<div class="partilha-fim"><p><strong>Este artigo ajudou?</strong> Envie para outra família ou para a escola.</p>{barra_compartilhar(a)}</div>
 <section class="referencias"><h2>Referências</h2><ol>{refs}</ol></section>
 <p class="aviso">Este conteúdo é educativo e não substitui a consulta com o oftalmologista. Encontrou um erro? Escreva para <a href="mailto:{C.EMAIL}">{C.EMAIL}</a>.</p>
 </div>
@@ -423,6 +444,15 @@ def arquivos_tecnicos(arts):
         linhas.append(f"<url><loc>{url('/' + slug + '/')}</loc><lastmod>{hoje}</lastmod></url>")
     open(os.path.join(SAIDA, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(linhas) + "\n</urlset>\n")
+    itens = ""
+    for a in sorted(arts, key=lambda x: (x["atualizado"], x["slug"]), reverse=True):
+        d = datetime.datetime.strptime(a["publicado"], "%Y-%m-%d").strftime("%a, %d %b %Y 09:00:00 -0300")
+        itens += (f'<item><title>{esc(a["titulo"])}</title><link>{url("/" + a["slug"] + "/")}</link>'
+                  f'<guid>{url("/" + a["slug"] + "/")}</guid><pubDate>{d}</pubDate><description>{esc(a["descricao"])}</description></item>\n')
+    open(os.path.join(SAIDA, "feed.xml"), "w").write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+        f'<title>{esc(C.SITE_NOME)}</title><link>{url("/")}</link><description>Visão infantil explicada sem complicação</description><language>pt-br</language>\n'
+        + itens + '</channel></rss>\n')
     open(os.path.join(SAIDA, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {url('/sitemap.xml')}\n")
     if C.ADSENSE_ID:
         pub = C.ADSENSE_ID.replace("ca-", "")

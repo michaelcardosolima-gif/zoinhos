@@ -166,3 +166,9 @@ li{margin:.3em 0}
 :root[data-tema="escuro"] .tema .sol{display:block}
 :root[data-tema="escuro"] img:not([src*=".svg"]){filter:brightness(.92)}
 :root[data-tema="escuro"] .rodape .selo{background:#e9eef5}
+.partilha{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
+.partilha a,.partilha button{flex:1 1 auto;min-height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 14px;border-radius:999px;font:700 .95rem/1 inherit;font-family:inherit;text-decoration:none;border:1px solid var(--borda);background:var(--branco);color:var(--titulo);cursor:pointer}
+.partilha .p-wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.partilha-fim{margin:2em 0 0;padding:16px 18px;border-radius:12px;background:var(--azul-claro)}
+.partilha-fim p{margin:0 0 4px}
+.partilha a,.partilha button{font-size:.95rem;font-weight:700;line-height:1}
