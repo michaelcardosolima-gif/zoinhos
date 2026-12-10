@@ -460,6 +460,8 @@ def main():
     pagina_404()
     shutil.copy(os.path.join(RAIZ, "fonte", "estilo.css"), SAIDA)
     shutil.copytree(os.path.join(RAIZ, "fonte", "marca"), os.path.join(SAIDA, "marca"))
+    for f in os.listdir(os.path.join(RAIZ, "fonte", "raiz")):
+        shutil.copy(os.path.join(RAIZ, "fonte", "raiz", f), SAIDA)
     os.makedirs(os.path.join(SAIDA, "materiais"), exist_ok=True)
     for m in C.MATERIAIS.values():
         origem = os.path.join(RAIZ, "fonte", "pdf", m["arquivo"])
