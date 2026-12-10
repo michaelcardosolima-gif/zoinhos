@@ -172,3 +172,8 @@ li{margin:.3em 0}
 .partilha-fim{margin:2em 0 0;padding:16px 18px;border-radius:12px;background:var(--azul-claro)}
 .partilha-fim p{margin:0 0 4px}
 .partilha a,.partilha button{font-size:.95rem;font-weight:700;line-height:1}
+.aprofunde{margin:2em 0 0;padding:16px 18px;border:1px solid var(--borda);border-radius:12px;background:var(--branco)}
+.aprofunde h2{margin-top:0;font-size:1.2rem}
+.aprofunde ul{margin:0;padding-left:1.2em}
+.aprofunde li{margin:.45em 0}
+.pilar{font-size:.95rem;color:var(--cinza);margin:-4px 0 10px}

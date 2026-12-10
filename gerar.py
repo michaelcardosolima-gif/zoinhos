@@ -246,6 +246,17 @@ def pagina_artigo(a, todos):
         indice = f'<details class="indice" open><summary>Neste artigo</summary><ol>{itens}</ol></details>'
     refs = "".join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t, u in a["ref"])
     material = bloco_material(a["material"]) if a.get("material") else ""
+    filhos = sorted([x for x in todos if x.get("pilar") == a["slug"]], key=lambda x: x["titulo"])
+    aprofunde = ""
+    if filhos:
+        aprofunde = ('<section class="aprofunde"><h2>Aprofunde em cada tema</h2><ul>'
+                     + "".join(f'<li><a href="/{x["slug"]}/">{esc(x["titulo"])}</a></li>' for x in filhos) + "</ul></section>")
+    pai = ""
+    if a.get("pilar"):
+        p_ = next((x for x in todos if x["slug"] == a["pilar"]), None)
+        if p_:
+            pai = f'<p class="pilar">Este artigo faz parte do guia <a href="/{p_["slug"]}/">{esc(p_["titulo"])}</a>.</p>'
+
     ligados = re.findall(r"\]\(/([a-z0-9-]+)/\)", a["corpo_md"])
     por_slug = {x["slug"]: x for x in todos}
     candidatos = [por_slug[s_] for s_ in dict.fromkeys(ligados) if s_ in por_slug and s_ != a["slug"]]
@@ -276,12 +287,14 @@ def pagina_artigo(a, todos):
 <p class="trilha"><a href="/">Início</a> › <a href="/categoria/{cat['slug']}/">{esc(cat['nome'])}</a></p>
 <h1>{esc(a['titulo'])}</h1>
 <p class="resumo">{esc(a['resumo'])}</p>
+{pai}
 <p class="meta"><span>Por {esc(C.AUTOR)}</span><span>Publicado em {data_br(a['publicado'])}</span>{atualizado}<span>{a['leitura']} min de leitura</span>{revisao}</p>
 <figure class="capa">{picture(a['capa'], a['capa_alt'], prioridade=True)}<figcaption>Foto: {esc(a['capa_credito'])}{'' if a['capa_credito']=='Pexels' else ' / Pexels'}</figcaption></figure>
 <div class="resposta"><strong class="rot">Resposta rápida</strong><p>{esc(a['resposta'])}</p></div>
 {barra_compartilhar(a)}
 {indice}
 <div class="conteudo">{corpo}</div>
+{aprofunde}
 {material}
 <div class="partilha-fim"><p><strong>Este artigo ajudou?</strong> Envie para outra família ou para a escola.</p>{barra_compartilhar(a)}</div>
 <section class="referencias"><h2>Referências</h2><ol>{refs}</ol></section>
