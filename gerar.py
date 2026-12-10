@@ -114,7 +114,7 @@ def md_para_html(texto):
 
 # ---------- moldura das páginas ----------
 TEMA_HEAD = '<script>(function(){var t;try{t=localStorage.getItem("tema")}catch(e){}if(!t){t=matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro"}document.documentElement.dataset.tema=t})();</script>'
-TEMA_BOTAO = '<script>(function(){var b=document.getElementById("tema");function at(){var e=document.documentElement.dataset.tema==="escuro";b.setAttribute("aria-label",e?"Ativar modo claro":"Ativar modo noturno");b.title=e?"Modo claro":"Modo noturno";}at();b.addEventListener("click",function(){var n=document.documentElement.dataset.tema==="escuro"?"claro":"escuro";document.documentElement.dataset.tema=n;try{localStorage.setItem("tema",n)}catch(e){}at();});})();</script>'
+TEMA_BOTAO = '<script>(function(){var b=document.getElementById("tema");function at(){var e=document.documentElement.dataset.tema==="escuro";b.setAttribute("aria-label",e?"Ativar modo claro":"Ativar modo escuro");b.title=e?"Modo claro":"Modo escuro";b.querySelector(".tema-txt").textContent=e?"Claro":"Escuro";}at();b.addEventListener("click",function(){var n=document.documentElement.dataset.tema==="escuro"?"claro":"escuro";document.documentElement.dataset.tema=n;try{localStorage.setItem("tema",n)}catch(e){}at();});})();</script>'
 
 LOGO = ('<svg viewBox="0 0 44 26" aria-hidden="true"><ellipse cx="11" cy="13" rx="10" ry="11" fill="#fff" stroke="#1d4e89" stroke-width="2.5"/>'
         '<ellipse cx="33" cy="13" rx="10" ry="11" fill="#fff" stroke="#1d4e89" stroke-width="2.5"/>'
@@ -167,7 +167,7 @@ def moldura(caminho, titulo, descricao, conteudo, imagem=None, tipo_og="website"
 <a class="pular" href="#principal">Pular para o conteúdo</a>
 <header class="topo"><div class="container">
 <a class="marca" href="/" aria-label="Zoinhos — página inicial"><img class="logo-dia" src="/marca/logo-topo.svg" alt="Zoinhos" width="153" height="28"><img class="logo-noite" src="/marca/logo-topo-noite.svg" alt="Zoinhos" width="153" height="28"></a>
-<div class="topo-acoes"><button class="tema" type="button" id="tema" aria-label="Ativar modo noturno" title="Modo noturno"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+<div class="topo-acoes"><button class="tema" type="button" id="tema" aria-label="Ativar modo escuro" title="Modo noturno"><svg class="lua" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span class="tema-txt">Escuro</span></button>
 <nav class="nav-pc" aria-label="Principal">{LINKS}</nav>
 <details class="menu"><summary aria-label="Abrir menu">Menu</summary>
 <nav aria-label="Principal no celular">{LINKS}</nav>

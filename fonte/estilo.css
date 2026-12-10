@@ -151,9 +151,9 @@ li{margin:.3em 0}
 /* Modo noturno */
 .logo-noite{display:none}
 .topo-acoes{display:flex;align-items:center;gap:8px}
-.tema{min-height:44px;min-width:44px;border:1px solid var(--borda);border-radius:12px;background:var(--branco);color:var(--titulo);
+.tema{min-height:44px;min-width:44px;gap:6px;padding:0 12px!important;font:inherit;font-size:.95rem;font-weight:700;border:1px solid var(--borda);border-radius:12px;background:var(--branco);color:var(--titulo);
   display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
-.tema svg{width:22px;height:22px}
+.tema svg{width:20px;height:20px;flex:none}
 .tema .sol{display:none}
 :root[data-tema="escuro"]{color-scheme:dark;
   --creme:#0f1724; --branco:#17233a; --texto:#e3eaf3; --cinza:#a7b4c5; --borda:#2a3b55;
