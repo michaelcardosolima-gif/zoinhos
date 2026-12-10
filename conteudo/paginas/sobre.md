@@ -18,7 +18,7 @@ Escrevemos pensando em quem não é da área da saúde. Quando usamos um termo t
 2. Pesquisamos em diretrizes e fontes reconhecidas, com prioridade para as brasileiras: Sociedade Brasileira de Oftalmologia Pediátrica (SBOP), Sociedade Brasileira de Pediatria (SBP), Conselho Brasileiro de Oftalmologia (CBO) e Ministério da Saúde.
 3. Cada artigo começa com uma resposta rápida e separa o que pode esperar a consulta de rotina do que precisa de atendimento no mesmo dia.
 4. Todas as referências ficam no fim do artigo, com link.
-5. Os artigos clínicos passam por revisão de um oftalmologista. O nome, o registro no CRM e a data da revisão aparecem no topo de cada artigo revisado.
+5. Estamos convidando oftalmologistas para revisar os artigos clínicos. Quando um artigo for revisado, o nome, o registro no CRM e a data da revisão aparecerão no topo dele.
 
 Saiba mais na nossa [Política editorial](/politica-editorial/).
 

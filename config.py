@@ -8,7 +8,7 @@ SLOGAN = "Visão infantil explicada para famílias e professores"
 
 # Enquanto a revisão clínica não terminar, deixe False: as páginas saem com "noindex"
 # e o Google não as coloca na busca. Depois da revisão, mude para True e gere de novo.
-INDEXAR = False
+INDEXAR = True
 
 AUTOR = "Equipe editorial Zoinhos"
 RESPONSAVEL = "Michael Cardoso de Lima"

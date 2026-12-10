@@ -17,7 +17,7 @@ Os temas vêm das dúvidas mais comuns de famílias e professores sobre a visão
 
 ## Revisão clínica
 
-Artigos sobre sinais, exames, doenças e tratamentos passam por revisão de um oftalmologista antes de serem indexados no Google. O nome do revisor, o CRM e a data da revisão aparecem no artigo. Só mostramos um revisor quando a revisão de fato aconteceu.
+Os artigos são escritos pela equipe editorial com base nas diretrizes das sociedades médicas citadas em cada texto. Estamos convidando oftalmologistas para revisar o conteúdo clínico. Quando um artigo for revisado, o nome do revisor, o CRM e a data da revisão aparecerão no topo dele. Só mostramos um revisor quando a revisão de fato aconteceu.
 
 ## Linguagem
 
