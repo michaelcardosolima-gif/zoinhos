@@ -77,6 +77,8 @@ O **crosslinking de colágeno corneano** é um tratamento que **fortalece a cór
 - **Elogie** os dias em que ela conseguir coçar menos.
 - Converse com o médico sobre **colírios** que diminuem a coceira.
 
+Veja também [Coçar os olhos faz mal?](/cocar-os-olhos-faz-mal/).
+
 ## Quando procurar atendimento rápido
 
 - **Perda súbita de visão com dor e o olho embranquecido**: em ceratocone avançado, a córnea pode inchar de repente (hidropsia). Procure atendimento no mesmo dia.

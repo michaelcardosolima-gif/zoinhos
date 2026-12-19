@@ -49,6 +49,8 @@ Em bebês com baixa visão, esfregar ou apertar os olhos com o dedo pode ser um 
 - **Ceratocone**: coçar com força e com frequência está ligado ao aparecimento e à piora dessa deformação da córnea. Veja [Ceratocone em crianças](/ceratocone-em-criancas/).
 - **Manchas vermelhas** na parte branca, por pequenos vasos que se rompem.
 
+Para entender em detalhe o que acontece dentro do olho quando a criança coça com força, veja [Coçar os olhos faz mal?](/cocar-os-olhos-faz-mal/).
+
 ## O que fazer
 
 1. **Descubra a causa**: observe quando e como a criança esfrega e conte ao médico.
