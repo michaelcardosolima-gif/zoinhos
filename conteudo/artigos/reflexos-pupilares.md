@@ -8,9 +8,9 @@ descricao: Por que o médico acende uma lanterna nos olhos da criança: como as 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Quando a luz entra num olho, as duas pupilas diminuem juntas. Observando essa reação com uma lanterna, o médico consegue saber se a retina e o nervo óptico estão levando a informação ao cérebro e se os nervos que controlam a pupila funcionam. É um teste rápido, que não depende da criança falar, e pode revelar problemas importantes mesmo em bebês.
-capa: 6749697
-capa_credito: Antoni Shkraba
-capa_alt: Um profissional faz exame de vista com um aparelho de luz.
+capa: 5996704
+capa_credito: Pavel Danilyuk
+capa_alt: Uma menina faz exame de vista com equipamento oftalmológico.
 pilar: exames-de-vista-infantil
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância | https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_saude_ocular_infancia_prevencao_deficiencias_visuais.pdf

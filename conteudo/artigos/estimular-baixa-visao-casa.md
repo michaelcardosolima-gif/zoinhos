@@ -8,9 +8,9 @@ descricao: Como adaptar a casa e os brinquedos para a criança com baixa visão:
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Para a criança com baixa visão, a casa pode virar um grande espaço de estímulo: boa luz sem ofuscar, objetos com cores fortes e contraste com o fundo, um cantinho de brincar sempre no mesmo lugar, brinquedos com som, textura e luz suave, poucos objetos por vez e caminhos livres. Tudo isso ajuda a criança a usar a visão que tem e a explorar com segurança.
-capa: 34928895
-capa_credito: Mehin Qehremanzade
-capa_alt: Carrinhos de brinquedo coloridos enfileirados.
+capa: 31137006
+capa_credito: Polesie Toys
+capa_alt: Um bebê brinca com brinquedos coloridos.
 pilar: bebe-com-deficiencia-visual
 ref: Ministério da Educação — recursos para deficiência visual | https://portal.mec.gov.br/seesp/arquivos/pdf/def_visual_2.pdf
 ref: Governo Federal — Baixa visão e acessibilidade | https://emag.governoeletronico.gov.br/cursoconteudista/introducao/deficiencia-visual-baixa-visao.html

@@ -8,9 +8,9 @@ descricao: Ultrassom do olho em crianças: quando é pedido, como é feito pela 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O ultrassom do olho usa ondas de som para formar imagens do interior do olho e da órbita. É pedido principalmente quando o médico não consegue ver o fundo do olho, por catarata, sangue ou inflamação, e para investigar tumores, descolamento de retina e caroços. Uma sonda com gel desliza sobre a pálpebra fechada. Não dói e não usa radiação.
-capa: 7108420
-capa_credito: Pavel Danilyuk
-capa_alt: Um médico faz um exame de ultrassom numa paciente.
+capa: 39192341
+capa_credito: Vitaly Gariev
+capa_alt: Um médico examina uma criança com estetoscópio.
 pilar: exames-de-vista-infantil
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância | https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_saude_ocular_infancia_prevencao_deficiencias_visuais.pdf

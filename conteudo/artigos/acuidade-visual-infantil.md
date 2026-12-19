@@ -9,9 +9,9 @@ publicado: 2026-12-10
 atualizado: 2026-12-10
 material: checklist-consulta
 resposta: Acuidade visual é a capacidade de enxergar detalhes, medida em cada olho separadamente. Em bebês, usa-se cartões de listras e a observação do olhar. Dos 2 aos 4 anos, figuras simples. Depois, a letra E ou C virada para lados diferentes e, por fim, as letras. A visão ainda está se desenvolvendo: o valor esperado muda com a idade, e o mais importante é a diferença entre os dois olhos.
-capa: 5996748
-capa_credito: Pavel Danilyuk
-capa_alt: Óculos apoiados sobre uma tabela de letras de exame de vista.
+capa: 6749769
+capa_credito: Antoni Shkraba
+capa_alt: Uma oftalmologista ajuda uma menina durante o exame de vista.
 pilar: como-o-medico-mede-o-grau
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: NICE — adaptações e apoio a crianças e adolescentes autistas | https://www.nice.org.uk/guidance/cg170/chapter/recommendations

@@ -8,9 +8,9 @@ descricao: Filtros e lentes coloridas para crianças sensíveis à luz: quando a
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Filtros terapêuticos são lentes que bloqueiam parte da luz ou certas cores e ajudam crianças com sensibilidade forte à luz, como no albinismo, na aniridia e em doenças da retina. A cor e a intensidade são escolhidas testando com a criança. Já as lentes coloridas vendidas para tratar dislexia não têm comprovação científica suficiente e não substituem a avaliação da leitura.
-capa: 39677819
-capa_credito: Quyet Nguyen
-capa_alt: Close de um olho com lente de contato colorida.
+capa: 31525801
+capa_credito: alameen .ng
+capa_alt: Uma criança de óculos escuros e roupa colorida.
 pilar: prismas-e-lentes-com-filtro
 ref: AAPOS — albinismo | https://www.aapos.org/glossary/albinism
 ref: Governo Federal — Baixa visão e acessibilidade | https://emag.governoeletronico.gov.br/cursoconteudista/introducao/deficiencia-visual-baixa-visao.html

@@ -5,9 +5,9 @@ tipo: Dúvida
 idade: 0–1 ano
 resumo: Quais prematuros precisam do exame de retina, quando ele é feito, por que pode haver retornos e como não perder o acompanhamento depois da alta.
 descricao: Retinopatia da prematuridade: quais bebês fazem o exame de retina, quando começa, como é feito e como organizar os retornos depois da alta hospitalar.
-capa: 4005603
-capa_alt: Um casal de mãos dadas ao lado de uma incubadora numa unidade neonatal.
-capa_credito: Vidal Balielo Jr.
+capa: 34185199
+capa_alt: Um médico cuida de bebês recém-nascidos numa incubadora da UTI neonatal.
+capa_credito: Speak Media Uganda
 publicado: 2026-12-09
 atualizado: 2026-12-09
 material: checklist-consulta

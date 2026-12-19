@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Como a toxoplasmose atinge os olhos, por que bebês com toxoplasmose congênita precisam de exames de retina, os sinais de uma nova crise, o tratamento e como prevenir.
 descricao: Toxoplasmose ocular e congênita: como atinge a retina, por que acompanhar o bebê, sinais de nova crise, tratamento e como prevenir na gravidez.
-capa_alt: Uma mulher grávida conversa com o médico numa consulta.
+capa_alt: Uma enfermeira mede o pé de um recém-nascido.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A toxoplasmose é uma infecção causada por um parasita que pode atingir a retina e deixar cicatrizes. Bebês que pegaram a infecção na gravidez podem nascer com lesões ou desenvolvê-las depois, por isso precisam de exames de retina regulares. As crises podem voltar ao longo da vida, com visão embaçada, manchas e olho vermelho, e devem ser tratadas rápido.
-capa: 7088487
-capa_credito: MART PRODUCTION
+capa: 19976477
+capa_credito: Bruno Curly
 ref: Ministério da Saúde — toxoplasmose | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/t/toxoplasmose/toxoplasmose/
 ref: Ministério da Saúde — diretriz de toxoplasmose gestacional e congênita | https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2022/nota-tecnica-no-1002022-cgpam-dsmi-saps-ms.pdf/view
 ---

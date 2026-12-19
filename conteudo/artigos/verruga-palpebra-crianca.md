@@ -8,9 +8,9 @@ descricao: Caroço, verruga ou bolinha na pálpebra da criança: molusco, caláz
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A maioria dos caroços na pálpebra das crianças é benigna: calázio, terçol, molusco contagioso, verrugas virais e pequenos cistos. Muitos melhoram sozinhos ou com compressas mornas. Procure o médico se o caroço cresce rápido, sangra, muda de cor, deforma a pálpebra, cobre a pupila ou vem com olho vermelho persistente. Hemangiomas que crescem perto do olho precisam de avaliação rápida.
-capa: 7848431
-capa_credito: Vika Glitter
-capa_alt: Retrato de uma criança com sardas no rosto.
+capa: 12883633
+capa_credito: Amine İspir
+capa_alt: Rosto de uma criança iluminado pela luz do sol.
 pilar: palpebras-e-cilios
 ref: AAPOS — molusco contagioso próximo ao olho | https://www.aapos.org/glossary/molluscum-contagiosum
 ref: AAPOS — epibléfaro | https://www.aapos.org/glossary/epiblepharon

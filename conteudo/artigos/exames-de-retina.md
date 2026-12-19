@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: O que cada exame da retina mostra e como é feito em crianças: fundo de olho, mapeamento de retina, retinografia (foto do fundo do olho) e OCT (imagem em camadas).
 descricao: Fundo de olho, mapeamento de retina, retinografia e OCT em crianças: o que cada exame mostra, como é feito, se precisa de colírio e como preparar.
-capa_alt: Uma profissional de jaleco branco ajusta um aparelho de exame de olhos.
+capa_alt: Uma menina faz exame de vista com um oftalmologista.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Os exames de retina olham o fundo do olho, onde ficam a retina e o nervo óptico. O fundo de olho e o mapeamento são feitos pelo médico com luz e lentes, com a pupila dilatada. A retinografia tira fotos e o OCT faz imagens em camadas, como um corte. Nenhum dói, mas a criança precisa ficar parada e olhar para a luz por alguns momentos.
-capa: 6749713
-capa_credito: Antoni Shkraba
+capa: 5996761
+capa_credito: Pavel Danilyuk
 ref: National Eye Institute — descolamento de retina | https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment
 ref: Academia Americana de Oftalmologia — avaliação ocular pediátrica | https://www.aaojournal.org/article/S0161-64202200866-1/fulltext
 ---

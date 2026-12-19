@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Quando a criança precisa de prótese ocular, por que ela ajuda no crescimento do rosto, como é a adaptação, a limpeza e por que as trocas são frequentes na infância.
 descricao: Prótese ocular infantil: quando é indicada, por que ajuda no crescimento do rosto, como é a adaptação, a limpeza e por que precisa de trocas frequentes.
-capa_alt: Uma criança sorri em frente a um fundo de folhas verdes.
+capa_alt: Uma mãe beija o filho sorridente ao ar livre.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A prótese ocular é uma peça feita sob medida que substitui a aparência do olho quando ele precisou ser retirado ou é muito pequeno. Ela não devolve a visão, mas ajuda o rosto da criança a crescer de forma equilibrada e melhora a aparência e a autoestima. Precisa de limpeza, consultas regulares e trocas frequentes, porque a criança cresce.
-capa: 41235832
-capa_credito: ynb 1987
+capa: 29346121
+capa_credito: Almir reis
 ref: National Eye Institute — próteses e conformadores oculares | https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/anophthalmia-and-microphthalmia/eye-devices-anophthalmia-and-microphthalmia
 ref: Academia Americana de Oftalmologia — avaliação ocular pediátrica | https://www.aaojournal.org/article/S0161-64202200866-1/fulltext
 ---

@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 3–6 anos, 6–12 anos
 resumo: Quais recursos de acessibilidade ajudam crianças cegas e com baixa visão nas ruas, em lojas, transportes, eventos e na internet, e o que a lei brasileira garante.
 descricao: Acessibilidade para crianças cegas e com baixa visão: piso tátil, sinais sonoros, audiodescrição, braille, sites acessíveis e o que a lei garante.
-capa_alt: Uma pessoa cega caminha com bengala branca sobre o piso tátil de uma calçada.
+capa_alt: Uma menina cega sentada no sofá segurando a bengala.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Acessibilidade visual é o conjunto de recursos que permite que pessoas cegas ou com baixa visão circulem, se informem e participem com autonomia: piso tátil, sinais sonoros, contraste, informação em braille e em áudio, audiodescrição e sites compatíveis com leitores de tela. A Lei Brasileira de Inclusão garante esses direitos, também para crianças.
-capa: 7188737
-capa_credito: Eren Li
+capa: 6609419
+capa_credito: Tima Miroshnichenko
 ref: Lei Brasileira de Inclusão — Lei 13.146/2015 | https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm
 ref: Ministério dos Direitos Humanos — Cartilha de Direitos da Pessoa com Deficiência | https://www.gov.br/mdh/pt-br/navegue-por-temas/pessoa-com-deficiencia/publicacoes/cartilha-de-direitos-da-pessoa-com-deficiencia/WEB___Cartilha_direitos___v4.pdf#page=17
 ---

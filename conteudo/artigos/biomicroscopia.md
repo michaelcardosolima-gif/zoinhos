@@ -8,9 +8,9 @@ descricao: Biomicroscopia com lâmpada de fenda: o que o exame vê no olho da cr
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A biomicroscopia é o exame feito com a lâmpada de fenda, um microscópio com uma faixa de luz. Ela mostra com aumento as pálpebras, a conjuntiva, a córnea, a íris e o cristalino. Ajuda a encontrar inflamações, arranhões, catarata, ceratocone, sinais de alergia e muitas outras alterações. Não dói. A criança apoia o queixo e olha para frente; para bebês, há aparelhos portáteis.
-capa: 5996693
-capa_credito: Pavel Danilyuk
-capa_alt: Um aparelho de exame de olhos com lentes finas sobre fundo marrom.
+capa: 6749786
+capa_credito: Antoni Shkraba
+capa_alt: Uma menina faz exame de vista num aparelho da clínica.
 pilar: exames-de-vista-infantil
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância | https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_saude_ocular_infancia_prevencao_deficiencias_visuais.pdf

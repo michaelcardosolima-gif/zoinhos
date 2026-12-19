@@ -8,9 +8,9 @@ descricao: Como prevenir acidentes com os olhos das crianças em casa: cozinha, 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A maioria dos acidentes com os olhos das crianças acontece em casa e pode ser evitada. Os principais riscos são produtos de limpeza, objetos com ponta, quinas de móveis, brinquedos de arremesso, panelas e fogos. Guarde produtos no alto e trancados, proteja quinas, supervisione brincadeiras e tenha um plano: em caso de produto químico, lave o olho com muita água por pelo menos 20 minutos.
-capa: 9462220
-capa_credito: Liliana Drew
-capa_alt: Uma pessoa limpa armários de cozinha brancos com um pano azul.
+capa: 6651153
+capa_credito: cottonbro studio
+capa_alt: Um pai e duas filhas lavam a louça juntos na cozinha.
 pilar: acidentes-com-os-olhos
 ref: AAPOS — acidentes e proteção ocular | https://aapos.org/glossary/eye-injury-and-safety
 ref: Poison Control — exposição de produtos químicos nos olhos | https://www.poison.org/articles/help-for-poisons-splashed-in-the-eye

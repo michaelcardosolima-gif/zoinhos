@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 1–3 anos, 3–6 anos, 6–12 anos
 resumo: O que fazer na hora quando cai produto químico no olho, quando a criança bate o olho ou quando entra um cisco, quando ir à emergência e como prevenir acidentes em casa.
 descricao: Primeiros cuidados com acidentes nos olhos da criança: produto químico, batida, cisco e objeto. O que fazer na hora, o que evitar e quando ir à emergência.
-capa_alt: Uma criança lava verduras na pia da cozinha.
+capa_alt: Um menino de cabelo cacheado lava as mãos no banheiro.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Produto químico no olho: lave imediatamente com bastante água limpa por pelo menos 20 minutos e depois procure atendimento. Batida com sangue, dor forte, visão diferente ou pupila deformada: emergência. Objeto espetado no olho: não tire, proteja com um copo e vá à emergência. Ligue para o Disque-Intoxicação da Anvisa (0800 722 6001) se tiver dúvida sobre o produto.
-capa: 33737279
-capa_credito: kenan zhang
+capa: 6336845
+capa_credito: Tima Miroshnichenko
 ref: AAPOS — acidentes e proteção ocular | https://aapos.org/glossary/eye-injury-and-safety
 ref: Poison Control — exposição de produtos químicos nos olhos | https://www.poison.org/articles/help-for-poisons-splashed-in-the-eye
 ref: Anvisa — Disque-Intoxicação | https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/disque-intoxicacao

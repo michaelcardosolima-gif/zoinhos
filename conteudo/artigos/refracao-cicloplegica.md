@@ -8,9 +8,9 @@ descricao: Exame de grau com colírio: por que o grau da criança só é medido 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: As crianças têm um foco muito forte, que consegue "esconder" parte da hipermetropia e até imitar miopia. A refração cicloplégica usa um colírio que relaxa temporariamente o músculo do foco, para medir o grau verdadeiro. Ela é considerada indispensável no primeiro exame de grau da criança, em quem tem olho torto ou olho preguiçoso e quando o grau não está claro.
-capa: 8376199
-capa_credito: Tima Miroshnichenko
-capa_alt: Um médico pinga colírio no olho de um paciente.
+capa: 12637722
+capa_credito: Bruno Curly
+capa_alt: Metade do rosto de uma menina de olhos verdes, bem de perto.
 pilar: como-o-medico-mede-o-grau
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: NICE — adaptações e apoio a crianças e adolescentes autistas | https://www.nice.org.uk/guidance/cg170/chapter/recommendations

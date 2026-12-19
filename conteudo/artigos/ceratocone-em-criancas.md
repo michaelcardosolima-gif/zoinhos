@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 6–12 anos
 resumo: O que é o ceratocone, por que esfregar os olhos aumenta o risco, os sinais de alerta em crianças e adolescentes, os exames da córnea e os tratamentos para frear a doença.
 descricao: Ceratocone em crianças e adolescentes: o que é, a relação com coçar os olhos, sinais de alerta, exames da córnea e o crosslinking para frear a doença.
-capa_alt: Um estudante de braços cruzados na entrada da escola.
+capa_alt: Um adolescente de jaqueta preta olha para a câmera.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Ceratocone é quando a córnea, a parte transparente da frente do olho, fica fina e em forma de cone, deixando a visão borrada e distorcida. Costuma começar na adolescência e pode avançar rápido em jovens. Coçar muito os olhos aumenta o risco. Grau que muda muito, principalmente astigmatismo, é sinal de alerta. O crosslinking pode frear a doença quando feito cedo.
-capa: 8499484
-capa_credito: RDNE Stock project
+capa: 452558
+capa_credito: Suleman  Mukhtar
 ref: Academia Americana de Oftalmologia — ceratocone | https://www.aao.org/eye-health/diseases/what-is-keratoconus
 ref: Academia Americana de Oftalmologia — consenso em ceratocone | https://www.aao.org/eyenet/article/keratoconus-new-consensus-new-goals
 ---

@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Para que servem os colírios com corticoide, por que eles exigem receita e acompanhamento, quais efeitos podem causar nos olhos e como usar com segurança.
 descricao: Colírio com corticoide em criança: quando o oftalmologista indica, riscos como glaucoma e catarata e por que não usar sem receita e acompanhamento.
-capa_alt: Frasco de solução, estojo e pinça para cuidados com os olhos sobre fundo azul.
+capa_alt: Rosto de uma criança de perfil, com gotas de água perto do olho.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Colírios com corticoide são remédios fortes contra inflamação, úteis em casos como alergia grave, inflamações dentro do olho e depois de cirurgias. Usados sem controle, podem aumentar a pressão do olho, causar glaucoma e catarata e piorar algumas infecções. Por isso, só devem ser usados com receita e com acompanhamento do oftalmologista.
-capa: 5843418
-capa_credito: Nataliya Vaitkevich
+capa: 13893100
+capa_credito: Gabriel Frank
 ref: AAPOS — conjuntivite alérgica | https://www.aapos.org/glossary/allergic-conjunctivitis
 ref: DailyMed — informações de segurança de prednisolona oftálmica | https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1474d1df-70b6-4b1e-86d1-3349aa6d42fb
 ref: AAPOS — glaucoma na infância | https://www.aapos.org/glossary/glaucoma-in-children

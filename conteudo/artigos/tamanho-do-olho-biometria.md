@@ -8,9 +8,9 @@ descricao: Biometria e comprimento axial: por que o tamanho do olho está ligado
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O comprimento axial é a medida do olho da frente até o fundo, em milímetros. Na miopia, o olho costuma ser mais comprido que o necessário, e a imagem de longe fica embaçada. A biometria mede esse comprimento de forma rápida, sem dor e sem encostar no olho, na maioria dos aparelhos. Ela ajuda o oftalmologista a ver se a miopia está avançando e se o tratamento está funcionando.
-capa: 38167597
-capa_credito: Fernando Capetillo
-capa_alt: Detalhe de um aparelho usado em exames de vista.
+capa: 5996641
+capa_credito: Pavel Danilyuk
+capa_alt: Uma menina faz teste de visão num aparelho.
 pilar: miopia-infantil
 ref: International Myopia Institute — recomendações clínicas sobre miopia | https://myopiainstitute.org/wp-content/uploads/2020/09/2023.02.12_IMI-Clinical-Myopia-Management-Guidelines-Report_Portuguese-1.pdf
 ref: AAPOS — Miopia na infância | https://aapos.org/glossary/myopia-and-treatment-of-myopia-in-children

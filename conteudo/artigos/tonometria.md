@@ -8,9 +8,9 @@ descricao: Tonometria é a medida da pressão do olho. Veja os aparelhos usados 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A tonometria mede a pressão dentro do olho, importante para diagnosticar e acompanhar o glaucoma. Em crianças, os aparelhos mais usados são o de rebote, que toca o olho de leve e rápido, quase sem a criança perceber, e o de aplanação, que encosta na córnea anestesiada. Em bebês e crianças que não colaboram, a medida às vezes é feita com sedação.
-capa: 15770386
-capa_credito: Jonathan Borba
-capa_alt: Detalhe dos botões de ajuste de um aparelho de lentes.
+capa: 5996646
+capa_credito: Pavel Danilyuk
+capa_alt: Uma menina faz teste de visão com instrumentos de exame.
 pilar: glaucoma-infantil
 ref: AAPOS — glaucoma na infância | https://www.aapos.org/glossary/glaucoma-in-children
 ref: Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância | https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_saude_ocular_infancia_prevencao_deficiencias_visuais.pdf

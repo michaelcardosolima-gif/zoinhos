@@ -5,9 +5,9 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: O que levar e como cuidar dos olhos das crianças em viagens de férias: óculos reserva, receita, colírios, proteção solar, viagens de carro e avião e o que fazer se surgir um problema longe de casa.
 descricao: Vai viajar nas férias com as crianças? Checklist para os olhos: óculos reserva, receita, colírios, sol, carro e avião e o que fazer longe de casa.
-capa: 7669214
+capa: 6300862
 capa_credito: Kampus Production
-capa_alt: Uma família prepara um piquenique ao ar livre.
+capa_alt: Duas crianças sentadas no carro durante um passeio.
 publicado: 2026-12-15
 atualizado: 2026-12-15
 ref: AAPOS — Óculos para crianças | https://aapos.org/browse/glossary/entry?GlossaryKey=af276378-bb49-4cf7-94a9-a4f7a622cd0c

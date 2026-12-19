@@ -5,13 +5,13 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: O que é o nistagmo, por que a criança vira a cabeça para enxergar, as causas mais comuns, os exames que investigam o tremor dos olhos e como ajudar na escola.
 descricao: Nistagmo infantil, os olhos que tremem: causas, por que a criança vira a cabeça para ver, os exames que investigam e dicas de leitura e conforto na escola.
-capa_alt: Uma criança usa um tablet para estudar em casa.
+capa_alt: Retrato em preto e branco de uma menina olhando para a frente.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 material: ficha-escola
 resposta: Nistagmo é um movimento repetido e involuntário dos olhos, como se eles "dançassem". Pode aparecer nos primeiros meses de vida e muitas vezes está ligado a algum problema no desenvolvimento da visão, que precisa ser investigado. A criança não vê o mundo tremendo e costuma achar uma posição da cabeça em que enxerga melhor. Nistagmo que aparece de repente em criança maior é urgente.
-capa: 4145035
-capa_credito: Julia M Cameron
+capa: 25254878
+capa_credito: Jon Champaigne
 ref: AAPOS — nistagmo | https://patients.aapos.org/glossary/nystagmus
 ref: AAPOS — doenças oculares genéticas em crianças | https://www.aapos.org/patient/patient-resources/genetic-info-patients/identifying-genetic-eye-disease-in-children
 ref: American Academy of Ophthalmology — nistagmo na infância | https://www.aao.org/education/disease-review/nystagmus-in-infancy-childhood

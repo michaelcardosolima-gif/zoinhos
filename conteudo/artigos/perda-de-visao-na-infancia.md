@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 3–6 anos, 6–12 anos
 resumo: O que é baixa visão, como apoiar a criança que perdeu visão, a reabilitação visual, a orientação e mobilidade, a autonomia em casa e a saúde emocional de todos.
 descricao: Baixa visão e perda de visão na infância: como apoiar a adaptação, reabilitação visual, orientação e mobilidade, autonomia em casa e o lado emocional.
-capa_alt: Uma pessoa cega caminha com bengala sobre o piso tátil.
+capa_alt: Uma menina de óculos escuros caminha com bengala.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Quando a criança perde visão, a reabilitação visual ajuda a usar o que ela ainda enxerga e a desenvolver outros caminhos, como o tato e a audição. Recursos como lupas, filtros, bengala, braille e tecnologia, junto com apoio emocional e adaptações na escola, permitem que ela continue aprendendo, brincando e ganhando autonomia.
-capa: 7188725
-capa_credito: Eren Li
+capa: 6607480
+capa_credito: Tima Miroshnichenko
 ref: Ministério da Saúde — Guia de Intervenção Precoce de 0 a 3 anos | https://bvsms.saude.gov.br/bvs/publicacoes/guia_intervencao_precoce_0_3_anos.pdf
 ref: Ministério da Saúde — Rede de Cuidados à Pessoa com Deficiência | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-com-deficiencia/rcpd
 ref: Instituto Benjamin Constant — atendimento educacional especializado | https://www.gov.br/pt-br/servicos/receber-atendimento-educacional-especializados-na-area-da-deficiencia-visual

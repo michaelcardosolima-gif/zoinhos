@@ -5,13 +5,13 @@ tipo: Dúvida
 idade: 3–6 anos, 6–12 anos
 resumo: Exemplos práticos de material adaptado para crianças com baixa visão ou cegueira: caderno, lápis, ampliação, contraste, recursos táteis, tecnologia e como começa o braille.
 descricao: Exemplos de material escolar adaptado para baixa visão e cegueira: caderno, contraste, ampliação, recursos táteis, tecnologia e o começo do braille.
-capa_alt: Uma mão toca um texto em braille numa folha de papel.
+capa_alt: Um aluno e o professor praticam leitura em braille.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 material: ficha-escola
 resposta: Para baixa visão, o material adaptado aposta em letras maiores, linhas mais escuras, cores com bom contraste, boa iluminação e recursos de ampliação, como lupas e tablets. Para crianças cegas, entram materiais táteis, livros em braille, áudio e leitores de tela. A escolha depende do que a criança enxerga e deve ser feita com a equipe de baixa visão e a escola.
-capa: 7188777
-capa_credito: Eren Li
+capa: 11568056
+capa_credito: Chris Del Santo
 ref: Ministério da Educação — recursos para deficiência visual | https://portal.mec.gov.br/seesp/arquivos/pdf/def_visual_2.pdf
 ref: Instituto Benjamin Constant — atendimento educacional especializado | https://www.gov.br/pt-br/servicos/receber-atendimento-educacional-especializados-na-area-da-deficiencia-visual
 ref: Governo Federal — Baixa visão e acessibilidade | https://emag.governoeletronico.gov.br/cursoconteudista/introducao/deficiencia-visual-baixa-visao.html

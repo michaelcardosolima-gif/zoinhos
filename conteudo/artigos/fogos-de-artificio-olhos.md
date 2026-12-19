@@ -5,9 +5,9 @@ tipo: Dúvida
 idade: 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Por que os fogos de artifício estão entre as principais causas de lesões graves nos olhos nas festas de fim de ano, como proteger as crianças e o que fazer se acontecer um acidente.
 descricao: Fogos de artifício podem causar lesões graves nos olhos das crianças. Veja como proteger no Réveillon e o que fazer na hora se houver um acidente.
-capa: 40172493
-capa_credito: Hoàng Tiến Anh
-capa_alt: Fogos de artifício coloridos explodindo no céu escuro.
+capa: 27070838
+capa_credito: Tim  Oliveira
+capa_alt: Silhueta de uma criança olhando um show de fogos de artifício de longe.
 publicado: 2026-12-15
 atualizado: 2026-12-15
 resposta: Fogos de artifício, inclusive os pequenos vendidos como "infantis", podem causar queimaduras, cortes e até perda da visão. Crianças não devem acender nem segurar fogos e devem assistir de longe, atrás de um adulto. Se um fogo atingir o olho, não esfregue, não lave com força nem tente tirar nada: proteja o olho com um copo e vá direto à emergência. Se for só pó ou fumaça, lave com bastante água limpa.

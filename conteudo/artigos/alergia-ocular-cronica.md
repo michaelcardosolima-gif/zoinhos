@@ -8,9 +8,9 @@ descricao: Ceratoconjuntivite vernal, a alergia ocular crônica da criança: sin
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A ceratoconjuntivite vernal é uma alergia ocular forte e duradoura, mais comum em meninos em idade escolar e em climas quentes. Causa coceira intensa, secreção grossa e pegajosa e muita sensibilidade à luz. Pode machucar a córnea, por isso precisa de acompanhamento com oftalmologista. O tratamento combina colírios antialérgicos, imunossupressores e, nas crises, corticoide por pouco tempo. Costuma melhorar na adolescência.
-capa: 19867746
-capa_credito: Marianna Pashchuk
-capa_alt: Uma abelha poliniza flores roxas na primavera.
+capa: 4000624
+capa_credito: Gustavo Fring
+capa_alt: Uma menina de casaco espirra ao ar livre.
 pilar: alergia-nos-olhos
 ref: AAPOS — conjuntivite alérgica | https://www.aapos.org/glossary/allergic-conjunctivitis
 ref: DailyMed — informações de segurança de prednisolona oftálmica | https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1474d1df-70b6-4b1e-86d1-3349aa6d42fb

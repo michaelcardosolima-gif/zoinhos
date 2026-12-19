@@ -8,9 +8,9 @@ descricao: Campimetria em crianças: o que é o campo visual, como é o exame, a
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O campo visual é tudo o que enxergamos ao redor enquanto olhamos para um ponto à frente. A campimetria mede esse campo: a criança olha para um ponto no centro de uma cúpula e aperta um botão quando vê luzes aparecerem nos lados. Exige atenção, por isso costuma ser feita a partir dos 7 a 8 anos. É pedida no glaucoma, em doenças do nervo óptico, da retina e do cérebro.
-capa: 5996657
+capa: 5996592
 capa_credito: Pavel Danilyuk
-capa_alt: Um médico ajusta um equipamento de exame de olhos.
+capa_alt: Uma criança faz exame de olhos com um oftalmologista.
 pilar: exames-de-vista-infantil
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância | https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_saude_ocular_infancia_prevencao_deficiencias_visuais.pdf

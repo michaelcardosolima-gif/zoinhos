@@ -5,9 +5,9 @@ tipo: Dúvida
 idade: 1–3 anos, 3–6 anos, 6–12 anos
 resumo: O que acontece dentro do olho quando a criança coça com força, quais problemas o hábito pode causar, como aliviar a coceira sem esfregar e estratégias para ajudar a criança a parar.
 descricao: Coçar os olhos faz mal? Veja o que acontece no olho quando a criança esfrega com força, os riscos como ceratocone e infecção e como ajudar a parar.
-capa: 2128806
-capa_credito: David Garrison
-capa_alt: Um jovem esfrega os olhos com as mãos, com expressão cansada.
+capa: 8654295
+capa_credito: Mikhail Nilov
+capa_alt: Uma criança de cabelo cacheado cobre um olho com a mão.
 publicado: 2026-12-19
 atualizado: 2026-12-19
 ref: Academia Americana de Oftalmologia — ceratocone | https://www.aao.org/eye-health/diseases/what-is-keratoconus

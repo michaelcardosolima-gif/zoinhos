@@ -8,9 +8,9 @@ descricao: Fundo de olho em crianças: o que o exame mostra na retina e no nervo
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O fundo de olho é o exame da parte de trás do olho: retina, mácula, vasos e nervo óptico. Com a pupila dilatada por colírio, o médico ilumina e observa com aparelhos e lentes. Ele pode encontrar retinoblastoma, cicatrizes de toxoplasmose, alterações da prematuridade, inchaço do nervo óptico, doenças genéticas e descolamentos. Faz parte do exame completo da criança, mesmo sem sintomas.
-capa: 11845503
-capa_credito: Вадим Биць
-capa_alt: Uma profissional usa um aparelho de exame de olhos na clínica.
+capa: 5996759
+capa_credito: Pavel Danilyuk
+capa_alt: Um profissional examina os olhos de uma menina.
 pilar: exames-de-retina
 ref: National Eye Institute — descolamento de retina | https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment
 ref: Academia Americana de Oftalmologia — avaliação ocular pediátrica | https://www.aaojournal.org/article/S0161-64202200866-1/fulltext

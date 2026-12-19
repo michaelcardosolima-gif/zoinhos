@@ -8,9 +8,9 @@ descricao: Pressão do olho em crianças: valores esperados, por que um número 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Em crianças, a pressão do olho costuma ser um pouco menor que em adultos e aumenta com a idade. Um número isolado não define glaucoma: choro, aperto das pálpebras, anestesia e a espessura da córnea mudam a medida. O médico avalia a pressão junto com o tamanho da córnea, o nervo óptico, o grau e a evolução ao longo do tempo. Pressão alta repetida, com outros sinais, precisa de tratamento.
-capa: 31831607
-capa_credito: Boko Shots
-capa_alt: Um menino sorridente aponta para o próprio rosto.
+capa: 5996652
+capa_credito: Pavel Danilyuk
+capa_alt: Uma menina faz exame de visão com equipamento médico.
 pilar: glaucoma-infantil
 ref: AAPOS — glaucoma na infância | https://www.aapos.org/glossary/glaucoma-in-children
 ref: DailyMed — informações de segurança de prednisolona oftálmica | https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1474d1df-70b6-4b1e-86d1-3349aa6d42fb

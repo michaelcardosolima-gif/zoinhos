@@ -8,9 +8,9 @@ descricao: Como a criança cega começa a aprender braille: preparação das mã
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O braille é um sistema de leitura e escrita com pontos em relevo, organizados em celas de até seis pontos. A preparação começa bem antes da escola, com brincadeiras que desenvolvem o tato, a força e a coordenação das mãos e as noções de espaço. A alfabetização em braille é feita com professores especializados, geralmente no Atendimento Educacional Especializado, junto com a turma comum.
-capa: 7265416
-capa_credito: Thirdman
-capa_alt: Mãos leem um livro em braille ao lado de uma máquina de escrever em braille.
+capa: 7488073
+capa_credito: Nataliya Vaitkevich
+capa_alt: Uma criança sorridente de óculos escuros lê um livro em braille.
 pilar: material-escolar-adaptado
 ref: Instituto Benjamin Constant — carta de serviços | https://www.gov.br/pt-br/orgaos/instituto-benjamin-constant-1
 ref: Ministério da Educação — recursos para deficiência visual | https://portal.mec.gov.br/seesp/arquivos/pdf/def_visual_2.pdf

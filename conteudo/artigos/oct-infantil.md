@@ -8,9 +8,9 @@ descricao: OCT infantil (tomografia de coerência óptica): o que mostra nas cam
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O OCT é um exame que usa luz para formar imagens em alta resolução das camadas da retina e do nervo óptico, como um corte. A criança olha para um ponto de luz por alguns segundos; nada encosta no olho e não há radiação. É pedido para investigar baixa visão sem causa clara, acompanhar o glaucoma, inchaços na retina, doenças genéticas e o nervo óptico.
-capa: 6749702
-capa_credito: Antoni Shkraba
-capa_alt: Close de equipamentos usados em exames de vista.
+capa: 5996670
+capa_credito: Pavel Danilyuk
+capa_alt: Uma menina faz exame de vista com um oftalmologista.
 pilar: exames-de-retina
 ref: National Eye Institute — descolamento de retina | https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment
 ref: Academia Americana de Oftalmologia — avaliação ocular pediátrica | https://www.aaojournal.org/article/S0161-64202200866-1/fulltext

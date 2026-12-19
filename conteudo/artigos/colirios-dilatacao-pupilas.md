@@ -8,9 +8,9 @@ descricao: Colírios para dilatar a pupila de crianças: quais são, por que sã
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Os colírios de dilatação aumentam a pupila e relaxam o foco, permitindo medir o grau verdadeiro e examinar o fundo do olho. Os mais usados em crianças são tropicamida, ciclopentolato e fenilefrina, e às vezes atropina em casa. O efeito costuma durar de algumas horas a um dia, e com atropina até uma ou duas semanas. Visão de perto embaçada e sensibilidade à luz são normais.
-capa: 5843494
-capa_credito: Nataliya Vaitkevich
-capa_alt: Estojo e frasco de cuidados com os olhos sobre fundo colorido.
+capa: 5996655
+capa_credito: Pavel Danilyuk
+capa_alt: Uma menina faz exame de vista com um profissional.
 pilar: como-o-medico-mede-o-grau
 ref: Arquivos Brasileiros de Oftalmologia — diretriz brasileira de cicloplegia e midríase pediátrica | https://aboonline.org.br/details/6318/pt-BR
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022

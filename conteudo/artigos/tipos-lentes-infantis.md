@@ -8,9 +8,9 @@ descricao: Qual lente escolher para os óculos do seu filho: policarbonato ou Tr
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Para crianças, as lentes mais indicadas são de policarbonato ou Trivex, que são leves e resistentes a impacto. Antirrisco é muito útil, e antirreflexo ajuda no conforto. Lentes especiais, como as de controle da miopia, bifocais, prismas e filtros, só com indicação do oftalmologista. Filtro de luz azul não é necessário para proteger a visão das crianças.
-capa: 5996699
-capa_credito: Pavel Danilyuk
-capa_alt: Óculos e estojo de lente de contato sobre uma mesa, vistos de cima.
+capa: 5621828
+capa_credito: Gustavo Fring
+capa_alt: Uma menina escolhe óculos numa ótica com ajuda.
 pilar: oculos-para-crianca
 ref: AAPOS — Óculos para crianças | https://aapos.org/browse/glossary/entry?GlossaryKey=af276378-bb49-4cf7-94a9-a4f7a622cd0c
 ref: AAPOS — Miopia na infância | https://aapos.org/glossary/myopia-and-treatment-of-myopia-in-children

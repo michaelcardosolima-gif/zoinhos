@@ -9,9 +9,9 @@ publicado: 2026-12-10
 atualizado: 2026-12-10
 material: checklist-consulta
 resposta: O tampão cobre o olho que enxerga melhor por algumas horas por dia, obrigando o cérebro a usar o olho mais fraco. Ele é indicado para tratar o olho preguiçoso, depois de corrigir o grau. O tipo mais eficaz é o adesivo colado na pele. As horas são definidas pelo médico. Atividades divertidas de perto, rotina fixa e reforço positivo ajudam a criança a aceitar.
-capa: 5621858
-capa_credito: Gustavo Fring
-capa_alt: Uma menina de cabelo longo sentada dentro de casa.
+capa: 29066474
+capa_credito: Daka
+capa_alt: Uma criança brinca fantasiada de pirata, com tapa-olho.
 pilar: ambliopia-e-tampao
 ref: AAPOS — orientações a familiares sobre tampão | https://patients.aapos.org/glossary/patching-tips-for-parents
 ref: AAPOS — Ambliopia | https://aapos.org/glossary/amblyopia

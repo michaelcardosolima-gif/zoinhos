@@ -8,9 +8,9 @@ descricao: Heterocromia é ter olhos de cores diferentes. Veja os tipos, as caus
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Heterocromia é quando a criança tem os dois olhos de cores diferentes, ou partes de cores diferentes no mesmo olho. Quando existe desde o nascimento e o exame dos olhos é normal, costuma ser só uma característica, sem efeito na visão. Quando aparece depois, ou vem junto com outros sinais, pode indicar uma doença e precisa de avaliação.
-capa: 12718461
-capa_credito: Bruno Curly
-capa_alt: Uma jovem sorridente de olhos azuis marcantes.
+capa: 27999307
+capa_credito: Chermiti Mohamed
+capa_alt: Rosto de uma criança de olhos azuis marcantes e sardas.
 pilar: cor-dos-olhos-do-bebe
 ref: American Academy of Ophthalmology — heterocromia | https://www.aao.org/eye-health/diseases/what-is-heterochromia
 ref: HealthyChildren, American Academy of Pediatrics — cor dos olhos do bebê | https://www.healthychildren.org/English/ages-stages/baby/pages/Newborn-Eye-Color.aspx

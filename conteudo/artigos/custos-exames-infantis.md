@@ -9,9 +9,9 @@ publicado: 2026-12-10
 atualizado: 2026-12-10
 material: checklist-consulta
 resposta: Pelo SUS, consultas e exames oftalmológicos são gratuitos, com encaminhamento da UBS. Planos de saúde cobrem a maioria dos exames do rol da ANS. Na rede particular, os preços variam muito entre cidades e clínicas. Antes de pagar, pergunte o que está incluído na consulta, quais exames são cobrados à parte, se há retorno e se a sedação tem custo extra. Preço baixo não deve significar exame incompleto.
-capa: 7680696
-capa_credito: kaboompics
-capa_alt: Mãos usam uma calculadora rosa para organizar despesas.
+capa: 7653094
+capa_credito: Pavel Danilyuk
+capa_alt: Uma mãe e a filha conversam com um médico na consulta.
 pilar: onde-buscar-ajuda
 ref: ANS — cobertura de planos | https://www.gov.br/ans/pt-br/assuntos/consumidor/o-que-o-seu-plano-de-saude-deve-cobrir-1
 ref: Ministério da Saúde — Rede de Cuidados à Pessoa com Deficiência | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-com-deficiencia/rcpd

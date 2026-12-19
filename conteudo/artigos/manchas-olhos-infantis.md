@@ -8,9 +8,9 @@ descricao: Pinta, mancha vermelha, branca ou azulada no olho da criança: o que 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Manchas no olho da criança podem ser pintas benignas, pequenos sangramentos ou alterações que precisam de exame. Pintas na parte branca ou na íris costumam ser inofensivas, mas devem ser acompanhadas. Mancha vermelha depois de tosse ou vômito costuma sumir sozinha. Mancha branca na córnea ou na pupila, mancha que cresce ou muda de cor precisam de avaliação.
-capa: 17583301
-capa_credito: Nano Erdozain
-capa_alt: Close de um olho castanho com reflexos de luz.
+capa: 33669459
+capa_credito: Gizem Gökce
+capa_alt: Close do olho de uma criança.
 pilar: reflexo-branco-no-olho
 ref: American Academy of Ophthalmology — nevo ocular | https://aao.org/eye-health/diseases/what-is-nevus
 ref: Instituto Nacional de Câncer — retinoblastoma para a população | https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/infantojuvenil/especificos/retinoblastoma/versao-para-populacao

@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: O que é o glaucoma na infância, os sinais no bebê (olho grande, lacrimejamento e sensibilidade à luz), como a pressão do olho é medida e como é o tratamento.
 descricao: Glaucoma infantil: sinais no bebê como olho grande, lacrimejamento e incômodo com a luz, como a pressão do olho é medida e como é o tratamento.
-capa_alt: Um bebê sorrindo, apoiado num móvel de madeira perto da janela.
+capa_alt: Um bebê dorme tranquilo, visto de perto.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: O glaucoma infantil é o aumento da pressão dentro do olho que lesa o nervo óptico. Nos bebês, os sinais são olhos grandes, córnea azulada ou embaçada, lacrimejamento e muita sensibilidade à luz. É raro, mas urgente: o tratamento costuma ser cirúrgico e deve começar logo para proteger a visão. Crianças com glaucoma precisam de acompanhamento por toda a vida.
-capa: 765253
-capa_credito: Min An
+capa: 3976436
+capa_credito: Dobromir Dobrev
 ref: AAPOS — glaucoma na infância | https://www.aapos.org/glossary/glaucoma-in-children
 ref: Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância | https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_saude_ocular_infancia_prevencao_deficiencias_visuais.pdf
 ref: DailyMed — informações de segurança de prednisolona oftálmica | https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=1474d1df-70b6-4b1e-86d1-3349aa6d42fb

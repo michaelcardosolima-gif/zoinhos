@@ -5,9 +5,9 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Por que a pálpebra incha tanto depois de uma picada de mosquito ou outro inseto, como aliviar em casa, como diferenciar de infecção e quais sinais pedem atendimento rápido.
 descricao: Pálpebra inchada depois de picada de mosquito ou inseto: por que incha tanto, como aliviar em casa, como diferenciar de infecção e quando ir ao médico.
-capa: 27178285
-capa_credito: Egor Kamelev
-capa_alt: Um mosquito pousado num tecido, visto de muito perto.
+capa: 15963374
+capa_credito: Nikhil Manan
+capa_alt: Rosto de uma criança com uma mosca pousada.
 publicado: 2026-12-15
 atualizado: 2026-12-15
 resposta: A picada de inseto faz a pálpebra inchar muito porque a pele ali é fina e solta. Costuma vir com coceira, piorar ao acordar e melhorar em 1 a 3 dias com compressas frias. Procure atendimento se o inchaço aumentar, ficar quente e dolorido, vier com febre, dor para mexer o olho, olho saltado, visão diferente ou sinais de alergia grave, como falta de ar.

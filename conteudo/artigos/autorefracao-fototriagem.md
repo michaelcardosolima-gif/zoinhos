@@ -9,9 +9,9 @@ publicado: 2026-12-10
 atualizado: 2026-12-10
 material: ficha-escola
 resposta: O autorrefrator mede o grau automaticamente quando a criança olha para uma imagem dentro do aparelho. A fototriagem fotografa os olhos de longe e estima grau e alinhamento. Os dois são rápidos e úteis para triagem, mas podem errar em crianças sem colírio. Resultado alterado significa que a criança precisa de consulta completa com o oftalmologista, não que já tem diagnóstico.
-capa: 6749761
+capa: 6749772
 capa_credito: Antoni Shkraba
-capa_alt: Uma profissional faz exame com autorrefrator na clínica.
+capa_alt: Uma menina faz exame de vista no autorrefrator.
 pilar: como-o-medico-mede-o-grau
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022
 ref: NICE — adaptações e apoio a crianças e adolescentes autistas | https://www.nice.org.uk/guidance/cg170/chapter/recommendations

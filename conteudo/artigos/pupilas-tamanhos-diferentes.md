@@ -8,9 +8,9 @@ descricao: Anisocoria é quando as pupilas têm tamanhos diferentes. Veja quando
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Anisocoria é a diferença de tamanho entre as pupilas. Cerca de uma em cada cinco pessoas tem uma pequena diferença sem nenhuma doença. A anisocoria precisa de avaliação quando aparece de repente, vem com pálpebra caída, visão dupla, dor de cabeça, vômito, sonolência ou acontece depois de uma pancada. Nesses casos, procure atendimento no mesmo dia.
-capa: 35095962
-capa_credito: Gizem Gökce
-capa_alt: Close de um olho de íris castanha e cílios.
+capa: 7385959
+capa_credito: Ahmed akacha
+capa_alt: Rosto sorridente de uma menina, bem de perto.
 pilar: olhos-ou-pupilas-diferentes
 ref: AAPOS — anisocoria e síndrome de Horner | https://www.aapos.org/glossary/anisocoria-and-horners-syndrome
 ref: Royal Children’s Hospital — sinais de celulite orbitária e periorbitária | https://www.rch.org.au/clinicalguide/guideline_index/periorbital_and_orbital_cellulitis/

@@ -9,9 +9,9 @@ publicado: 2026-12-10
 atualizado: 2026-12-10
 material: ficha-escola
 resposta: O momento em que a criança usa telas é ótimo para observar a visão. Aproximar muito o aparelho do rosto, apertar os olhos, inclinar a cabeça, fechar um olho, piscar muito, esfregar os olhos e reclamar de dor de cabeça são sinais que merecem atenção. Se se repetem, marque uma consulta com o oftalmologista. Um olho que começa a desviar precisa de avaliação rápida.
-capa: 38451428
-capa_credito: Daka
-capa_alt: Um menino de camisa listrada sentado dentro de casa.
+capa: 29214423
+capa_credito: Boris Hamer
+capa_alt: Uma criança pequena usa um celular concentrada.
 pilar: telas-e-visao-infantil
 ref: AAPOS — telas e aprendizagem on-line | https://aapos.org/glossary/screen-time-and-online-learning
 ref: Conselho Brasileiro de Oftalmologia — uso de telas na infância e saúde ocular | https://sbop.com.br/medico/wp-content/uploads/sites/2/2024/04/Uso-de-telas-CBO.pdf.pdf

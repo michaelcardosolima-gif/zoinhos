@@ -8,9 +8,9 @@ descricao: Onde encontrar apoio para crianças cegas ou com baixa visão no Bras
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Crianças com deficiência visual podem contar com os Centros Especializados em Reabilitação do SUS, instituições especializadas como o Instituto Benjamin Constant, a Fundação Dorina Nowill e a Laramara, o Atendimento Educacional Especializado nas escolas, APAEs e associações locais. Para encontrar o serviço mais próximo, comece pela UBS, pela secretaria de saúde ou de educação da sua cidade.
-capa: 6609672
-capa_credito: Tima Miroshnichenko
-capa_alt: Uma pessoa caminha usando bengala.
+capa: 7307936
+capa_credito: Leeloo The First
+capa_alt: A mão de uma criança lê um livro em braille.
 pilar: onde-buscar-ajuda
 ref: Instituto Benjamin Constant — carta de serviços | https://www.gov.br/pt-br/orgaos/instituto-benjamin-constant-1
 ref: Ministério da Saúde — Rede de Cuidados à Pessoa com Deficiência | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-com-deficiencia/rcpd

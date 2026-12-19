@@ -5,12 +5,12 @@ tipo: Guia
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: As causas mais comuns de olho vermelho em crianças, como diferenciar conjuntivite viral, bacteriana e alérgica, o que a secreção indica, quando o antibiótico ajuda e os sinais de urgência.
 descricao: Olho vermelho na criança: tipos de conjuntivite, o que a remela e o pus indicam, cuidados em casa, quando usar antibiótico e sinais de alerta.
-capa_alt: Uma criança lava as mãos com sabonete na pia do banheiro.
+capa_alt: Uma menina passa por exame de olhos.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A causa mais comum de olho vermelho na criança é a conjuntivite, que pode ser por vírus, bactéria ou alergia. A maioria melhora em alguns dias com limpeza e cuidados simples. Procure atendimento se houver dor forte, visão embaçada, sensibilidade à luz, inchaço em volta do olho com febre, pancada, produto químico ou se for um recém-nascido.
-capa: 12932509
-capa_credito: Atlantic Ambience
+capa: 5996703
+capa_credito: Pavel Danilyuk
 ref: CDC — tratamento da conjuntivite | https://www.cdc.gov/conjunctivitis/treatment/index.html
 ref: CDC — conjuntivite em recém-nascidos | https://www.cdc.gov/conjunctivitis/newborns/index.html
 ref: CDC — avaliação clínica de conjuntivite | https://www.cdc.gov/conjunctivitis/hcp/clinical-overview/index.html

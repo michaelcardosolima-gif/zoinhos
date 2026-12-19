@@ -8,9 +8,9 @@ descricao: Sunning e sungazing: olhar para o sol não melhora a visão e pode qu
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Olhar diretamente para o sol não melhora a visão e pode queimar a retina, causando manchas na visão central que às vezes são permanentes. Isso vale também para o sol nascente ou poente e para eclipses. O que faz bem à visão é passar tempo ao ar livre com a luz do dia, sem olhar para o sol. Em eclipses, só use filtros próprios e certificados.
-capa: 19886907
-capa_credito: FranDany
-capa_alt: O sol se põe entre nuvens amareladas.
+capa: 12926266
+capa_credito: Photomandi PK
+capa_alt: Uma criança sorridente de óculos de sol ao ar livre.
 pilar: praia-piscina-e-sol
 ref: American Academy of Ophthalmology — sol, raios UV e saúde ocular | https://www.aao.org/eye-health/glasses-contacts/sun
 ref: American Academy of Ophthalmology — mitos sobre saúde ocular | https://www.aao.org/eye-health/tips-prevention/common-eye-vision-myths-facts

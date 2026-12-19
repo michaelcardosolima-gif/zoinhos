@@ -8,9 +8,9 @@ descricao: Sensibilidade ao contraste: por que ler a tabela não mostra toda a v
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Sensibilidade ao contraste é a capacidade de perceber objetos que se diferenciam pouco do fundo, como um degrau cinza num chão cinza ou um rosto na sombra. Uma criança pode ler bem letras pretas no branco e ainda ter dificuldade com baixo contraste. O teste usa letras ou figuras cada vez mais claras. Ele é útil na baixa visão e em doenças da retina, do nervo óptico e catarata.
-capa: 33723587
-capa_credito: Mikkel Kvist
-capa_alt: Foto em preto e branco de uma colina com neblina e casas embaixo.
+capa: 7494547
+capa_credito: Artem Podrez
+capa_alt: Uma menina de vestido rosa lê um livro de histórias.
 pilar: exames-de-vista-infantil
 ref: Governo Federal — Baixa visão e acessibilidade | https://emag.governoeletronico.gov.br/cursoconteudista/introducao/deficiencia-visual-baixa-visao.html
 ref: AAO e AAPOS — Triagem visual em bebês e crianças | https://www.aao.org/education/clinical-statement/vision-screening-infants-children-2022

@@ -9,9 +9,9 @@ publicado: 2026-12-10
 atualizado: 2026-12-10
 material: checklist-consulta
 resposta: Para a saúde dos olhos da criança, o profissional de referência é o oftalmologista, médico que diagnostica e trata doenças, receita óculos e faz cirurgias; o oftalmopediatra é o oftalmologista com dedicação a crianças. O ortoptista trabalha com o alinhamento dos olhos e a baixa visão, junto com o médico. O optometrista avalia o grau, mas o exame completo infantil é feito pelo oftalmologista.
-capa: 6749715
-capa_credito: Antoni Shkraba
-capa_alt: Uma oftalmologista olha uma tabela de visão no consultório.
+capa: 5996603
+capa_credito: Pavel Danilyuk
+capa_alt: Um médico examina a visão de uma menina com um aparelho.
 pilar: onde-buscar-ajuda
 ref: STF — decisão sobre optometria e formação superior | https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=475978&ori=1
 ref: Ministério da Saúde — Rede de Cuidados à Pessoa com Deficiência | https://www.gov.br/saude/pt-br/assuntos/saude-de-a-z/s/saude-da-pessoa-com-deficiencia/rcpd

@@ -8,9 +8,9 @@ descricao: Como ajudar crianças autistas ou com sensibilidade sensorial a usar 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Crianças com sensibilidade ao toque podem sentir os óculos como algo muito incômodo no nariz e nas orelhas. A adaptação funciona melhor em pequenos passos: tocar a armação, segurar perto do rosto, usar por segundos e ir aumentando, sempre ligando os óculos a algo que a criança adora. Armações leves de silicone com elástico ajudam. A terapia ocupacional pode guiar o processo.
-capa: 8654550
-capa_credito: Mikhail Nilov
-capa_alt: Um menino ruivo deitado na cama.
+capa: 8088091
+capa_credito: Artem Podrez
+capa_alt: Um menino ruivo de óculos na sala de aula.
 pilar: oculos-para-crianca
 ref: NICE — adaptações e apoio a crianças e adolescentes autistas | https://www.nice.org.uk/guidance/cg170/chapter/recommendations
 ref: AAPOS — Óculos para crianças | https://aapos.org/browse/glossary/entry?GlossaryKey=af276378-bb49-4cf7-94a9-a4f7a622cd0c

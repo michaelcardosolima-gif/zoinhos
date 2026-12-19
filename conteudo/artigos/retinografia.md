@@ -8,9 +8,9 @@ descricao: Retinografia é a foto do fundo do olho. Veja para que serve em crian
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A retinografia é uma fotografia colorida do fundo do olho, feita com uma câmera especial. Ela registra a retina, os vasos e o nervo óptico, permitindo comparar as imagens ao longo do tempo. É útil para acompanhar cicatrizes, tumores, o nervo óptico no glaucoma e doenças da retina. A criança olha para uma luz e há um flash forte. Em bebês, existem câmeras próprias.
-capa: 32209715
-capa_credito: José Antonio Otegui Auzmendi
-capa_alt: Um profissional faz exame de olhos numa lâmpada de fenda.
+capa: 5996642
+capa_credito: Pavel Danilyuk
+capa_alt: Um profissional examina a visão de uma criança com um aparelho.
 pilar: exames-de-retina
 ref: National Eye Institute — descolamento de retina | https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment
 ref: Academia Americana de Oftalmologia — avaliação ocular pediátrica | https://www.aaojournal.org/article/S0161-64202200866-1/fulltext

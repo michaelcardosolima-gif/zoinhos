@@ -8,9 +8,9 @@ descricao: Conjuntivite em criança precisa de antibiótico? Veja quando o colí
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: A maioria das conjuntivites em crianças é causada por vírus e melhora sozinha, sem antibiótico. O antibiótico em colírio ou pomada pode ser indicado quando há secreção grossa e amarelada persistente, conjuntivite junto com dor de ouvido, em recém-nascidos, em quem usa lente de contato e em algumas situações da creche. Usar sem necessidade não acelera a cura e pode causar resistência.
-capa: 7745348
-capa_credito: Lana Kravchenko
-capa_alt: Comprimidos derramando de um frasco de remédio.
+capa: 31828707
+capa_credito: Vicky T M
+capa_alt: Rosto sorridente de uma criança com gotas de água.
 pilar: olho-vermelho-na-crianca
 ref: CDC — tratamento da conjuntivite | https://www.cdc.gov/conjunctivitis/treatment/index.html
 ref: CDC — avaliação clínica de conjuntivite | https://www.cdc.gov/conjunctivitis/hcp/clinical-overview/index.html

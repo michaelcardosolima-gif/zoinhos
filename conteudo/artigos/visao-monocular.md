@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Como é enxergar com um olho só, por que proteger o olho bom é tão importante, adaptações na rotina, na escola e nos esportes e os direitos da pessoa com visão monocular.
 descricao: Criança que enxerga com um olho só: como fica a visão, por que proteger o olho bom, adaptações na escola e nos esportes e os direitos da visão monocular.
-capa_alt: Um menino de cabelo trançado aproveita um dia de sol ao ar livre.
+capa_alt: Uma criança de óculos de proteção faz um experimento.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Visão monocular é quando a criança enxerga bem com apenas um olho. Ela consegue estudar, brincar e fazer quase tudo, mas tem menos noção de profundidade e de campo visual de um lado. O mais importante é proteger o olho que enxerga, com óculos de policarbonato e óculos de proteção nos esportes, e fazer consultas regulares. No Brasil, a visão monocular é reconhecida como deficiência visual.
-capa: 12887080
-capa_credito: Mizuno K
+capa: 7606211
+capa_credito: RDNE Stock project
 ref: AAPOS — acidentes e proteção ocular | https://aapos.org/glossary/eye-injury-and-safety
 ref: AAPOS — Óculos para crianças | https://aapos.org/browse/glossary/entry?GlossaryKey=af276378-bb49-4cf7-94a9-a4f7a622cd0c
 ref: Academia Americana de Oftalmologia — avaliação ocular pediátrica | https://www.aaojournal.org/article/S0161-64202200866-1/fulltext

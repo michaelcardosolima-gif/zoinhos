@@ -8,9 +8,9 @@ descricao: Por que a criança esfrega tanto os olhos: sono, alergia, grau, olho 
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: Esfregar os olhos de vez em quando, principalmente com sono, é normal. Quando a criança esfrega com frequência e força, pode haver alergia, grau não corrigido, olho seco, cílios encostando no olho, irritação por telas ou só um hábito. Coçar com força repetidamente pode piorar a alergia, levar germes aos olhos e, com o tempo, contribuir para o ceratocone. Vale investigar a causa.
-capa: 6958639
-capa_credito: kaboompics
-capa_alt: Um adolescente cansado sentado no sofá.
+capa: 13994317
+capa_credito: Ayşegül Akdaş
+capa_alt: Um bebê enrolado num cobertor cobre os olhos com as mãos.
 pilar: alergia-nos-olhos
 ref: AAPOS — conjuntivite alérgica | https://www.aapos.org/glossary/allergic-conjunctivitis
 ref: Academia Americana de Oftalmologia — ceratocone | https://www.aao.org/eye-health/diseases/what-is-keratoconus

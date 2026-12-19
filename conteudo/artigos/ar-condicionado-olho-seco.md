@@ -5,9 +5,9 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Por que o ar-condicionado e o ventilador podem ressecar os olhos das crianças no calor, os sinais de olho seco, como ajustar o ambiente e quando procurar o oftalmologista.
 descricao: Ar-condicionado e ventilador podem ressecar os olhos das crianças no verão. Veja os sinais de olho seco, como ajustar o ambiente e quando ir ao médico.
-capa: 18692328
-capa_credito: Aadith Praveen k
-capa_alt: Um ventilador antigo ao lado de cortinas claras num quarto iluminado.
+capa: 7504993
+capa_credito: Artem Podrez
+capa_alt: Uma menina dorme tranquila na cama.
 publicado: 2026-12-15
 atualizado: 2026-12-15
 ref: AAPOS — telas e aprendizagem on-line | https://aapos.org/glossary/screen-time-and-online-learning

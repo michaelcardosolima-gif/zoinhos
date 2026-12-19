@@ -5,12 +5,12 @@ tipo: Dúvida
 idade: 0–1 ano, 1–3 anos, 3–6 anos, 6–12 anos
 resumo: Como o albinismo afeta os olhos, por que a criança tem sensibilidade à luz, nistagmo e baixa visão, e quais apoios ajudam na rotina, no sol e na escola.
 descricao: Albinismo e visão na infância: sensibilidade à luz, nistagmo, baixa visão e grau alto. Veja os exames, a proteção contra o sol e os apoios na escola.
-capa_alt: Uma mãe abraça o filho pequeno no colo, em frente a uma parede de tijolos.
+capa_alt: Uma criança com albinismo sorri brincando com água.
 publicado: 2026-12-10
 atualizado: 2026-12-10
 resposta: No albinismo, a falta de pigmento afeta a pele, o cabelo e também os olhos. A maioria das crianças tem baixa visão, sensibilidade forte à luz, nistagmo e grau alto. A visão costuma ser estável ao longo da vida. Óculos, filtros, chapéu, recursos de ampliação e adaptações na escola ajudam muito a criança a aprender e brincar como as outras.
-capa: 8910472
-capa_credito: kaboompics
+capa: 15204099
+capa_credito: Jonathan Shembere
 ref: AAPOS — albinismo | https://www.aapos.org/glossary/albinism
 ref: AAPOS — doenças oculares genéticas em crianças | https://www.aapos.org/patient/patient-resources/genetic-info-patients/identifying-genetic-eye-disease-in-children
 ---
