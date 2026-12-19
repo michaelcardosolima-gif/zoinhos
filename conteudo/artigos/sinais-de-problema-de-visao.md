@@ -140,6 +140,10 @@ Algumas crianças têm mais chance de ter problemas de visão e precisam de exam
 
 ## Perguntas frequentes
 
+### Dor de cabeça pode ser da visão?
+
+Pode, principalmente quando aparece depois de ler ou usar telas e melhora com descanso. Veja [Dor de cabeça na criança pode ser da visão?](/dor-de-cabeca-e-visao/).
+
 ### Meu filho senta perto da TV. Ele precisa de óculos?
 
 Não necessariamente. Muitas crianças sentam perto por hábito ou para ver melhor os detalhes. Mas, se ele também aperta os olhos, aproxima livros do rosto ou tem dificuldade de ver o quadro, marque uma consulta.
